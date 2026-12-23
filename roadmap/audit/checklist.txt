@@ -1,0 +1,384 @@
+# Networking expert checklist, written from the K&R TOC, RFC index, Linux net/ tree and expert knowledge before reading the roadmap.
+Arch | packet switching | packet switch
+Arch | circuit switching | circuit switch
+Arch | FDM/TDM | FDM|TDM|frequency-division|time-division
+Arch | store-and-forward | store-and-forward
+Arch | access networks DSL/cable/FTTH | DSL|cable|FTTH|fiber to the home
+Arch | IXP | IXP|internet exchange
+Arch | tier-1 ISP | tier-1|tier 1
+Arch | PoP / multihoming | point of presence|PoP|multi-?hom
+Arch | content provider networks | content[- ]provider network|private network
+Arch | ARPANET history | ARPANET
+Arch | Cerf-Kahn / TCP/IP origins | Cerf|Kahn
+Arch | protocol definition | what is a protocol|protocol defin
+Delay | processing delay | processing delay|nodal processing
+Delay | queuing delay | queu(e)?ing delay
+Delay | transmission delay L/R | transmission delay
+Delay | propagation delay | propagation delay
+Delay | traffic intensity La/R | traffic intensity
+Delay | packet loss on full buffer | packet loss|buffer overflow|drop
+Delay | throughput bottleneck | bottleneck
+Delay | bandwidth-delay product | bandwidth[- ]delay product|BDP
+Delay | bufferbloat | bufferbloat
+Delay | Little's law | Little'?s law
+Layers | OSI 7-layer | OSI
+Layers | 5-layer Internet stack | five-layer|5-layer|Internet protocol stack
+Layers | encapsulation | encapsulat
+Layers | segment/datagram/frame naming | datagram
+Layers | middlebox layer violation | middlebox
+Attack | DoS / DDoS | DDoS|denial[- ]of[- ]service
+Attack | packet sniffing | sniff
+Attack | IP spoofing | spoof
+Attack | botnet / malware | botnet|malware
+Attack | SYN flood | SYN flood
+Attack | SYN cookies | SYN cookie
+Attack | amplification / reflection | amplification|reflection
+App | client-server vs P2P | client-server|peer-to-peer|P2P
+App | socket as process door | socket
+App | port numbers | port number
+App | well-known ports | well-known port
+App | transport service requirements | throughput|timing|reliab
+App | bind/listen/accept | accept\(|listen\(|bind\(
+App | connect | connect\(
+App | recvfrom/sendto | recv_from|sendto|send_to|recvfrom
+App | SO_REUSEADDR | SO_REUSEADDR|reuseaddr|reuse_address
+App | non-blocking sockets | non-?blocking
+App | backlog / accept queue | backlog|accept queue
+App | TCP_NODELAY / Nagle | Nagle|TCP_NODELAY|nodelay
+App | half-close shutdown | shutdown|half-close
+App | partial reads / framing | partial read|short read|framing
+App | byte order / htons | network byte order|big-endian|htons
+App | getaddrinfo | getaddrinfo|ToSocketAddrs|to_socket_addrs
+HTTP | HTTP request line | request line
+HTTP | status codes | status code
+HTTP | headers Host | Host header|Host:
+HTTP | persistent connections | persistent
+HTTP | non-persistent | non-persistent
+HTTP | pipelining | pipelin
+HTTP | head-of-line blocking | head-of-line|HOL
+HTTP | chunked transfer encoding | chunked
+HTTP | Content-Length | Content-Length
+HTTP | cookies | cookie
+HTTP | conditional GET / If-Modified-Since | conditional GET|If-Modified-Since
+HTTP | ETag | ETag
+HTTP | Cache-Control | Cache-Control
+HTTP | web cache / proxy | proxy
+HTTP | CONNECT method | CONNECT
+HTTP | request smuggling | smuggl
+HTTP | keep-alive | keep-alive|keepalive
+HTTP | REST / methods GET POST PUT | POST
+HTTP | RFC 9110 semantics | 9110|9112
+HTTP2 | binary framing | fram(e|ing) layer|binary fram
+HTTP2 | streams and multiplexing | multiplex
+HTTP2 | HPACK | HPACK
+HTTP2 | Huffman coding | Huffman
+HTTP2 | dynamic table | dynamic table
+HTTP2 | SETTINGS frame | SETTINGS
+HTTP2 | WINDOW_UPDATE flow control | WINDOW_UPDATE
+HTTP2 | stream priority | priorit
+HTTP2 | server push | server push|PUSH_PROMISE
+HTTP2 | RST_STREAM / GOAWAY | GOAWAY|RST_STREAM
+HTTP2 | h2spec | h2spec
+HTTP2 | ALPN | ALPN
+HTTP2 | rapid reset attack | rapid reset
+QUIC | QUIC connection IDs | connection ID
+QUIC | 0-RTT | 0-RTT
+QUIC | 1-RTT handshake | 1-RTT
+QUIC | QUIC streams | QUIC stream|stream frame|STREAM frame
+QUIC | packet number spaces | packet number space
+QUIC | QUIC loss detection RFC 9002 | 9002|loss detection
+QUIC | packet protection / header protection | header protection|packet protection
+QUIC | connection migration | migration
+QUIC | QPACK | QPACK
+QUIC | HTTP/3 | HTTP/3
+QUIC | version negotiation / Initial packet | Initial packet|version negotiation
+QUIC | quinn | quinn
+QUIC | quiche | quiche
+DNS | hierarchy root/TLD/authoritative | root server|TLD|authoritative
+DNS | recursive vs iterative | iterative
+DNS | local DNS / resolver | resolver
+DNS | caching / TTL | TTL
+DNS | RR types A AAAA NS CNAME MX | CNAME
+DNS | MX record | MX
+DNS | SOA record | SOA
+DNS | PTR / reverse DNS | PTR|reverse DNS|in-addr.arpa
+DNS | message format header/question/answer | question section|answer section|DNS header
+DNS | name compression | compression pointer|name compression|label compression
+DNS | glue records | glue
+DNS | DNS over TCP / truncation | truncat|TC bit
+DNS | EDNS(0) | EDNS
+DNS | DNSSEC | DNSSEC
+DNS | DoH / DoT | DoH|DNS over HTTPS|DoT|DNS over TLS
+DNS | cache poisoning / Kaminsky | poison|Kaminsky
+DNS | hickory-dns | hickory
+DNS | dig | \bdig\b
+DNS | zone files | zone file
+Mail | SMTP commands HELO MAIL RCPT DATA | RCPT
+Mail | SMTP reply codes | 250|354
+Mail | MIME | MIME
+Mail | IMAP | IMAP
+Mail | POP3 | POP3
+Mail | STARTTLS | STARTTLS
+Mail | SPF/DKIM/DMARC | DKIM|SPF|DMARC
+Mail | RFC 5321/5322 | 5321|5322
+Video | DASH | DASH
+Video | adaptive bitrate | bitrate|ABR
+Video | manifest file | manifest
+Video | CDN enter-deep / bring-home | enter deep|bring home
+Video | CDN cluster selection | cluster selection|DNS redirect
+Video | Netflix Open Connect | Netflix|Open Connect
+P2P | BitTorrent | BitTorrent
+P2P | tracker | tracker
+P2P | rarest first | rarest first
+P2P | tit-for-tat / choking | tit-for-tat|chok
+P2P | bencode | bencode
+P2P | DHT / Kademlia | DHT|Kademlia
+P2P | distribution time scaling | distribution time
+Transport | multiplexing/demultiplexing | demultiplex
+Transport | 4-tuple demux | 4-tuple|four-tuple
+Transport | UDP header | UDP header|UDP segment
+Transport | Internet checksum ones complement | one'?s[- ]complement|ones-complement
+Transport | pseudo-header | pseudo-header|pseudo header
+Transport | ephemeral ports | ephemeral
+RDT | rdt2.0 ACK/NAK | NAK
+RDT | sequence numbers alternating bit | alternating[- ]bit|rdt2\.1|rdt 2\.1
+RDT | rdt3.0 timeout | rdt3|rdt 3\.0|rdt3\.0
+RDT | stop-and-wait utilization | stop-and-wait
+RDT | pipelining utilization | utilization
+RDT | Go-Back-N | Go-Back-N|GBN
+RDT | Selective Repeat | Selective Repeat
+RDT | window size vs seq space | sequence[- ]number space|seq space|window size
+RDT | cumulative ACK | cumulative
+RDT | FSM specification | FSM|finite[- ]state
+TCP | three-way handshake | three-way handshake|3-way handshake
+TCP | TCP header fields | TCP header|segment structure
+TCP | sequence/ack numbers | acknowledg(e)?ment number
+TCP | MSS | MSS
+TCP | TCP options / window scale | window scal
+TCP | SACK | SACK
+TCP | timestamps option | timestamp
+TCP | EstimatedRTT / DevRTT | EstimatedRTT|SRTT|DevRTT|RTTVAR
+TCP | RTO computation RFC 6298 | 6298|RTO
+TCP | Karn's algorithm | Karn
+TCP | fast retransmit 3 dup ACKs | fast retransmit|duplicate ACK|dup ack
+TCP | delayed ACK | delayed ACK
+TCP | flow control rwnd | rwnd|receive window
+TCP | zero window probe | zero[- ]window|persist timer
+TCP | silly window syndrome | silly window
+TCP | FIN teardown | FIN
+TCP | TIME_WAIT | TIME_WAIT|TIME-WAIT
+TCP | RST | RST
+TCP | state machine LISTEN/SYN_SENT | SYN_SENT|SYN-SENT|SYN_RCVD|SYN-RECEIVED
+TCP | simultaneous open | simultaneous open
+TCP | ISN selection | ISN|initial sequence number
+TCP | RFC 9293 | 9293
+TCP | keepalive | keepalive|keep-alive
+TCP | TCP Fast Open | Fast Open|TFO
+CC | slow start | slow start
+CC | congestion avoidance AIMD | AIMD|additive[- ]increase
+CC | fast recovery | fast recovery
+CC | ssthresh | ssthresh
+CC | Tahoe vs Reno | Tahoe
+CC | NewReno | NewReno
+CC | CUBIC | CUBIC
+CC | BBR | BBR
+CC | Vegas / delay-based | Vegas|delay-based
+CC | ECN | ECN
+CC | L4S / DCTCP | L4S|DCTCP
+CC | fairness / Jain | fairness|Jain
+CC | throughput formula Mathis | Mathis|1\.22|MSS/\(RTT
+CC | congestion collapse | congestion collapse
+CC | pacing | pacing
+CC | MPTCP | MPTCP|Multipath TCP
+CC | Linux tcp_congestion_ops | tcp_congestion_ops|tcp_cubic|tcp_bbr
+Router | forwarding vs routing | forwarding
+Router | data vs control plane | control plane
+Router | longest prefix match | longest[- ]prefix
+Router | TCAM | TCAM
+Router | switching fabric memory/bus/crossbar | crossbar
+Router | input/output queuing HOL | output port|input port
+Router | buffer sizing RTT*C/sqrt(N) | buffer siz|sqrt
+Router | FIFO / priority / round robin | round[- ]robin
+Router | WFQ | WFQ|weighted fair
+Router | RED / AQM | AQM|\bRED\b|random early
+Router | CoDel / fq_codel | CoDel|fq_codel
+Router | net neutrality | neutrality
+IP | IPv4 header | IPv4 header|datagram format
+IP | TTL hop limit | hop limit|TTL
+IP | fragmentation / DF bit | fragment
+IP | path MTU discovery | PMTUD|path MTU
+IP | header checksum | header checksum
+IP | CIDR | CIDR
+IP | subnet masks | subnet
+IP | private address RFC 1918 | 1918|10\.0\.0\.0|192\.168
+IP | broadcast address | broadcast
+IP | DHCP DORA | DHCP
+IP | NAT translation table | NAT
+IP | NAT traversal STUN/TURN/ICE | STUN|TURN|ICE|hole punch
+IP | carrier-grade NAT | CGNAT|carrier-grade
+IP | IPv6 header | IPv6 header
+IP | IPv6 extension headers | extension header
+IP | SLAAC | SLAAC
+IP | NDP | neighbor discovery|NDP
+IP | tunneling 6in4 / dual stack | dual[- ]stack|tunnel
+IP | address aggregation / route summarization | aggregat
+IP | IANA / RIR allocation | RIR|IANA|ICANN
+SDN | match-plus-action | match-plus-action|match\+action|match-action
+SDN | flow table | flow table
+SDN | OpenFlow | OpenFlow
+SDN | SDN controller (ONOS/ODL) | ONOS|OpenDaylight|controller
+SDN | P4 | \bP4\b
+SDN | end-to-end argument | end-to-end argument
+SDN | IP hourglass | hourglass
+Routing | Dijkstra | Dijkstra
+Routing | Bellman-Ford | Bellman-Ford
+Routing | count-to-infinity | count-to-infinity|count to infinity
+Routing | poisoned reverse | poison(ed)? reverse
+Routing | split horizon | split horizon
+Routing | routing oscillations | oscillat
+Routing | OSPF LSA | LSA
+Routing | OSPF areas | area
+Routing | RIP | \bRIP\b
+Routing | IS-IS | IS-IS
+Routing | ECMP | ECMP|equal[- ]cost
+Routing | hot potato routing | hot[- ]potato
+BGP | eBGP / iBGP | iBGP
+BGP | AS-PATH | AS-PATH|AS_PATH
+BGP | NEXT-HOP | NEXT-HOP|NEXT_HOP
+BGP | LOCAL_PREF | LOCAL_PREF|local preference
+BGP | MED | MED
+BGP | best path selection | best[- ]path|route selection
+BGP | Gao-Rexford / valley-free | Gao|valley-free|customer.*provider
+BGP | BGP messages OPEN/UPDATE/KEEPALIVE | UPDATE
+BGP | BGP FSM | Established|OpenSent
+BGP | prefix hijack | hijack
+BGP | RPKI / ROV | RPKI|ROV
+BGP | route reflectors | route reflector
+BGP | anycast | anycast
+BGP | BIRD / GoBGP / FRR | BIRD|GoBGP|FRR
+ICMP | ICMP types echo/time-exceeded | time exceeded|echo request
+ICMP | traceroute mechanism | traceroute
+ICMP | port unreachable | port unreachable|unreachable
+ICMP | ICMPv6 | ICMPv6
+Mgmt | SNMP | SNMP
+Mgmt | MIB | MIB
+Mgmt | NETCONF | NETCONF
+Mgmt | YANG | YANG
+Mgmt | gNMI / streaming telemetry | gNMI|telemetry
+Link | framing | framing
+Link | parity / 2D parity | parity
+Link | CRC | CRC
+Link | CSMA/CD | CSMA/CD|CSMA
+Link | ALOHA | ALOHA
+Link | MAC address | MAC address
+Link | ARP | ARP
+Link | ARP spoofing | ARP spoof|ARP poison
+Link | Ethernet frame format | Ethernet frame|EtherType
+Link | switch self-learning | self-learning|learning switch
+Link | switch vs router | switches vs routers|switch vs|routers vs
+Link | VLAN 802.1Q | 802\.1Q|VLAN
+Link | spanning tree | spanning tree|STP
+Link | MPLS | MPLS
+Link | VXLAN | VXLAN
+Link | data center fat-tree/Clos | Clos|fat-tree
+Link | MTU / jumbo frames | MTU|jumbo
+Link | day in the life of a web request | day in the life
+Wireless | 802.11 CSMA/CA | CSMA/CA
+Wireless | RTS/CTS hidden terminal | RTS|hidden terminal
+Wireless | association / beacons | association|beacon
+Wireless | 802.11 frame 4 addresses | four address|4 address|address fields
+Wireless | 4G/5G architecture | 5G
+Wireless | mobility / handoff | handoff|handover
+Wireless | Mobile IP / indirect routing | Mobile IP|indirect routing|home agent
+Wireless | TCP over wireless | wireless.*TCP|TCP.*wireless
+Wireless | Bluetooth | Bluetooth
+Crypto | symmetric ciphers AES | AES
+Crypto | block cipher modes CBC/CTR/GCM | GCM|CBC|CTR
+Crypto | AEAD | AEAD
+Crypto | ChaCha20-Poly1305 | ChaCha20
+Crypto | RSA | RSA
+Crypto | Diffie-Hellman / ECDHE | Diffie-Hellman|ECDHE|X25519
+Crypto | hash functions SHA-256 | SHA-256|SHA256
+Crypto | HMAC | HMAC
+Crypto | HKDF | HKDF
+Crypto | digital signatures | signature
+Crypto | certificates / X.509 / CA | X\.509|certificate authorit
+Crypto | nonce / replay attack | nonce|replay
+Crypto | forward secrecy | forward secrecy
+Crypto | ap1.0-ap5.0 authentication | ap[1-5]\.0|authentication protocol
+TLS | TLS 1.3 handshake | TLS 1\.3
+TLS | ClientHello / ServerHello | ClientHello
+TLS | key schedule | key schedule
+TLS | record layer | record layer|TLS record
+TLS | SNI | SNI|server name indication
+TLS | session resumption PSK | resumption|PSK
+TLS | certificate validation chain | chain
+TLS | rustls | rustls
+TLS | RFC 8446 / 8448 | 8446|8448
+TLS | ECH | ECH|Encrypted Client Hello
+TLS | PGP | PGP
+TLS | mTLS | mTLS|mutual TLS
+Sec | IPsec ESP / AH | ESP
+Sec | tunnel vs transport mode | tunnel mode|transport mode
+Sec | security association SAD/SPD | security association|SAD|SPD
+Sec | IKE | IKE
+Sec | WireGuard | WireGuard
+Sec | WPA2 4-way handshake | 4-way handshake|four-way handshake|WPA
+Sec | stateless packet filter | packet filter|stateless
+Sec | stateful firewall conntrack | stateful|conntrack
+Sec | application gateway | application gateway|application-level gateway
+Sec | IDS signature vs anomaly | signature-based|anomaly
+Sec | Snort / Suricata / Zeek | Snort|Suricata|Zeek
+Sec | nftables / iptables / netfilter | nftables|iptables|netfilter
+Linux | sk_buff | sk_buff|skb
+Linux | NAPI | NAPI
+Linux | socket buffers rmem/wmem | rmem|wmem|SO_RCVBUF
+Linux | epoll | epoll
+Linux | io_uring | io_uring
+Linux | kqueue / IOCP | kqueue|IOCP
+Linux | GSO/GRO/TSO | GSO|GRO|TSO
+Linux | RSS / RPS / multiqueue | RSS|RPS|receive side scaling
+Linux | eBPF | eBPF
+Linux | XDP | XDP
+Linux | AF_XDP | AF_XDP
+Linux | DPDK | DPDK
+Linux | AF_PACKET / raw sockets | AF_PACKET|raw socket
+Linux | libpcap / BPF filter | libpcap|pcap
+Linux | network namespaces | namespace
+Linux | tc qdisc / netem | netem
+Linux | TUN/TAP | TUN
+Linux | zero-copy sendfile / MSG_ZEROCOPY | zero-copy|sendfile|MSG_ZEROCOPY
+Linux | C10K problem | C10K|c10k
+Linux | ss / netstat / ethtool | \bss\b|netstat|ethtool
+Linux | sysctl tcp tuning | sysctl
+Rust | tokio runtime | tokio
+Rust | mio | mio
+Rust | async/await futures | async
+Rust | bytes crate / zero-copy parsing | bytes crate|Bytes|BytesMut
+Rust | nom / parser combinators | nom
+Rust | smoltcp | smoltcp
+Rust | hyper | hyper
+Rust | h2 crate | \bh2\b
+Rust | pnet / etherparse | pnet|etherparse
+Rust | tun-tap / tun crate | tun-tap|tun crate|tun_tap|tokio-tun
+Rust | aya eBPF | aya
+Rust | proptest / fuzzing (cargo-fuzz) | proptest|cargo-fuzz|cargo fuzz|fuzz
+Rust | criterion benchmarks | criterion|bench
+Tools | Wireshark | Wireshark
+Tools | tcpdump | tcpdump
+Tools | iperf | iperf
+Tools | curl | curl
+Tools | nc / netcat | netcat|\bnc\b
+Tools | mininet | Mininet
+Tools | Wireshark Kurose labs | gaia\.cs\.umass|Wireshark lab
+Courses | Stanford CS144 | CS144
+Courses | Beej's guide | Beej
+Courses | Jon Gjengset rust TCP | Gjengset
+Proto | WebSocket | WebSocket
+Proto | gRPC | gRPC
+Proto | NTP / clock sync | NTP
+Proto | RTP / WebRTC | RTP|WebRTC
+Proto | SCTP | SCTP
+Proto | protocol versioning / extensibility | versioning|extensib
+Proto | length-prefixed framing / TLV | length-prefix|TLV|type-length-value
+Proto | idempotency / retries | idempot
