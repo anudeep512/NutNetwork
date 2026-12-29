@@ -105,7 +105,7 @@ export const phases = [
   ],
   further: [
     ["DOCS", "Kurose & Ross Wireshark labs (WiFi, 4G/5G)", U.krlabs, "traces and questions for 7.L"],
-    ["BOOK", "Private 5G: A Systems Approach (source)", "https://github.com/SystemsApproach/private5g", "Peterson, Sunay, Davie; RAN and mobile core"],
+    ["BOOK", "Private 5G: A Systems Approach (source)", "https://github.com/SystemsApproach/private5g", "Peterson, Sunay, Davie; look for the chapters on the radio network and the mobile core. Chapter numbers not checked here"],
     ["REPO", "free5GC gtp5g kernel module", "https://www.github.com/free5gc/gtp5g", "real GTP-U data plane to compare against"],
     ["DOCS", "free5GC gtp5g design", "https://github.com/free5gc/free5gc.github.io/blob/main/docs/guide/Gtp5g/design.md", "PDR/FAR model in the UPF"],
     ["PAPER", "A P4-based 5G User Plane Function", "https://www.cs.princeton.edu/~jrex/papers/up4-sosr21.pdf", "UPF as a programmable data plane"],
@@ -432,7 +432,7 @@ export const phases = [
     ["DOCS", "Trail of Bits handbook: Wycheproof", "https://trailofbits.github.io/testing-handbook-preview/pr-preview/pr-2/docs/crypto/wycheproof", "wiring vectors into tests"],
     ["BLOG", "Julia Evans: a toy version of TLS", "https://jvns.ca/blog/2022/03/23/a-toy-version-of-tls/", "same exercise, lessons learned"],
     ["COURSE", "TLS from scratch (learn by building)", "https://its-saeed.github.io/learn-by-building/tls/print.html", "Rust exercises from primitives up"],
-    ["BOOK", "TLS from Scratch in Rust (sample)", "https://leanpub.com/tlsfromscratchinrust/sample.pdf", "chapter on the 1.3 handshake"],
+    ["BOOK", "TLS from Scratch in Rust (sample)", "https://leanpub.com/tlsfromscratchinrust/sample.pdf", "free sample of a paid book; look for the chapter on the 1.3 handshake. Its number is not checked here"],
     ["REPO", "cipher: educational TLS 1.3 in Rust", "https://github.com/sudokatie/cipher", "compare structure with yours"],
     ["TALK", "TLSv1.3 from scratch (LCA 2021)", "https://lca2021.linux.org.au/schedule/presentation/50", "talk on the same build"],
     ["FORUM", "IETF TLS list: BoringSSL's test suite", "https://mailarchive.ietf.org/arch/msg/tls/Czdoo_rGuZjf7JbFnWNxTN1hOyU/", "BoGo announced"],

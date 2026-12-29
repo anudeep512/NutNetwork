@@ -1,0 +1,1405 @@
+{
+ "trpl": {
+  "type": "BOOK",
+  "title": "The Rust Programming Language",
+  "sections": {
+   "17.5": "chapter 17.5: A Closer Look at the Traits for Async",
+   "21.1": "chapter 21.1: Building a Single-Threaded Web Server",
+   "21.2": "chapter 21.2: From a Single-Threaded to a Multithreaded Server"
+  },
+  "urls": {
+   "17.5": "https://doc.rust-lang.org/book/ch17-05-traits-for-async.html",
+   "21.1": "https://doc.rust-lang.org/book/ch21-01-single-threaded.html",
+   "21.2": "https://doc.rust-lang.org/book/ch21-02-multithreaded.html"
+  }
+ },
+ "tlpi": {
+  "type": "BOOK",
+  "title": "The Linux Programming Interface (Kerrisk)",
+  "unverified": 1,
+  "sections": {
+   "56": "chapter 56: Sockets: Introduction",
+   "59": "chapter 59: Sockets: Internet Domains",
+   "60": "chapter 60: Sockets: Server Design",
+   "61": "chapter 61: Sockets: Advanced Topics",
+   "63": "chapter 63: Alternative I/O Models"
+  }
+ },
+ "tcpip": {
+  "type": "BOOK",
+  "title": "TCP/IP Illustrated, Volume 1, 2nd ed. (Fall & Stevens)",
+  "unverified": 1,
+  "sections": {
+   "4": "chapter 4: ARP",
+   "5": "chapter 5: The Internet Protocol",
+   "6": "chapter 6: DHCP and autoconfiguration",
+   "7": "chapter 7: Firewalls and NAT",
+   "8": "chapter 8: ICMPv4 and ICMPv6",
+   "13": "chapter 13: TCP Connection Management",
+   "14": "chapter 14: TCP Timeout and Retransmission",
+   "15": "chapter 15: TCP Data Flow and Window Management",
+   "16": "chapter 16: TCP Congestion Control"
+  }
+ },
+ "rfc1122": {
+  "title": "Requirements for Internet Hosts - Communication Layers",
+  "sections": {
+   "1.1.3": "Internet Protocol Suite",
+   "1.1.1": "Internet Hosts",
+   "4.1.3": "SPECIFIC ISSUES",
+   "4": "TRANSPORT PROTOCOLS",
+   "4.1.3.1": "Ports",
+   "4.2.3.4": "When to Send Data",
+   "1.2.2": "Robustness Principle",
+   "2.3.2.1": "ARP Cache Validation"
+  }
+ },
+ "rfc970": {
+  "title": "On Packet Switches With Infinite Storage",
+  "sections": {}
+ },
+ "rfc4271": {
+  "title": "A Border Gateway Protocol 4 (BGP-4)",
+  "sections": {
+   "1.1": "Definition of Commonly Used Terms",
+   "3": "Summary of Operation",
+   "4.3": "UPDATE Message Format",
+   "9.1.2.2": "Breaking Ties (Phase 2)",
+   "5": "Path Attributes",
+   "8.2.2": "Finite State Machine",
+   "6.8": "BGP Connection Collision Detection",
+   "9.1": "Decision Process"
+  }
+ },
+ "rfc1958": {
+  "title": "Architectural Principles of the Internet",
+  "sections": {
+   "2": "Is there an Internet Architecture?"
+  }
+ },
+ "rfc801": {
+  "title": "NCP/TCP transition plan",
+  "sections": {}
+ },
+ "rfc2681": {
+  "title": "A Round-trip Delay Metric for IPPM",
+  "sections": {
+   "2": "A Singleton Definition for Round-trip Delay"
+  }
+ },
+ "rfc7567": {
+  "title": "IETF Recommendations Regarding Active Queue Management",
+  "sections": {
+   "1": "Introduction",
+   "2": "The Need for Active Queue Management",
+   "1.2": "Active Queue Management to Manage Latency"
+  }
+ },
+ "rfc8289": {
+  "title": "Controlled Delay Active Queue Management",
+  "sections": {
+   "3": "Understanding the Building Blocks of Queue Management",
+   "3.2": "Target Setpoint",
+   "5": "Annotated Pseudocode for CoDel AQM"
+  }
+ },
+ "rfc792": {
+  "title": "Internet Control Message Protocol",
+  "sections": {}
+ },
+ "rfc1812": {
+  "title": "Requirements for IP Version 4 Routers",
+  "sections": {
+   "5.3.1": "Time to Live (TTL)",
+   "5.2.1": "Forwarding Algorithm",
+   "5.2.4.3": "Next Hop Address",
+   "4.3.2.7": "When Not to Send ICMP Errors",
+   "4.3.2.8": "Rate Limiting",
+   "4.3.2": "GENERAL ISSUES"
+  }
+ },
+ "rfc6349": {
+  "title": "Framework for TCP Throughput Testing",
+  "sections": {
+   "3": "Methodology",
+   "3.3.1": "Minimum TCP RWND"
+  }
+ },
+ "rfc3439": {
+  "title": "Some Internet Architectural Guidelines and Philosophy",
+  "sections": {
+   "3": "Layering Considered Harmful"
+  }
+ },
+ "rfc4987": {
+  "title": "TCP SYN Flooding Attacks and Common Mitigations",
+  "sections": {
+   "2": "Attack Description",
+   "3": "Common Defenses",
+   "3.6": "SYN Cookies"
+  }
+ },
+ "rfc2827": {
+  "title": "Network Ingress Filtering: Defeating Denial of Service Attacks which employ IP Source Address Spoofing",
+  "sections": {}
+ },
+ "rfc6335": {
+  "title": "Internet Assigned Numbers Authority (IANA) Procedures for the Management of the Service Name and Transport Protocol Port Number Registry",
+  "sections": {
+   "6": "Port Number Ranges"
+  }
+ },
+ "rfc8085": {
+  "title": "UDP Usage Guidelines",
+  "sections": {
+   "3.1": "Congestion Control Guidelines",
+   "3.2": "Message Size Guidelines"
+  }
+ },
+ "rfc768": {
+  "title": "User Datagram Protocol",
+  "sections": {}
+ },
+ "rfc9293": {
+  "title": "Transmission Control Protocol (TCP)",
+  "sections": {
+   "3.6": "Closing a Connection",
+   "3.10.7.1": "CLOSED STATE",
+   "3.1": "Header Format",
+   "3.4.1": "Initial Sequence Number Selection",
+   "3.8.1": "Retransmission Timeout",
+   "3.8.6": "Managing the Window",
+   "3.3.2": "State Machine Overview",
+   "3.5": "Establishing a Connection",
+   "3.4": "Sequence Numbers",
+   "3.10.7": "SEGMENT ARRIVES",
+   "3.10": "Event Processing",
+   "3.10.7.4": "Other States"
+  }
+ },
+ "rfc9110": {
+  "title": "HTTP Semantics",
+  "sections": {
+   "3": "Terminology and Core Concepts",
+   "9.3": "Method Definitions",
+   "13.1": "Preconditions",
+   "13.1.2": "If-None-Match",
+   "15.5": "Client Error 4xx",
+   "7.6.1": "Connection"
+  }
+ },
+ "rfc9112": {
+  "title": "HTTP/1.1",
+  "sections": {
+   "9.3": "Persistence",
+   "6.3": "Message Body Length",
+   "7.1": "Chunked Transfer Coding",
+   "11.2": "Request Smuggling",
+   "2.2": "Message Parsing"
+  }
+ },
+ "rfc6265": {
+  "title": "HTTP State Management Mechanism",
+  "sections": {
+   "5.1.3": "Domain Matching",
+   "5.4": "The Cookie Header",
+   "8": "Security Considerations"
+  }
+ },
+ "rfc9111": {
+  "title": "HTTP Caching",
+  "sections": {
+   "4.2": "Freshness",
+   "4.1": "Calculating Cache Keys with the Vary Header Field",
+   "3": "Storing Responses in Caches"
+  }
+ },
+ "rfc9113": {
+  "title": "HTTP/2",
+  "sections": {
+   "4.1": "Frame Format",
+   "5.1": "Stream States",
+   "5.2": "Flow Control",
+   "8.4": "Server Push",
+   "3.4": "HTTP/2 Connection Preface",
+   "5.4": "Error Handling",
+   "6.9.2": "Initial Flow-Control Window Size",
+   "10.5": "Denial-of-Service Considerations",
+   "6.10": "CONTINUATION",
+   "7": "Error Codes"
+  }
+ },
+ "rfc7541": {
+  "title": "HPACK: Header Compression for HTTP/2",
+  "sections": {
+   "5.1": "Integer Representation",
+   "C.3": "Request Examples without Huffman Coding",
+   "4.1": "Calculating Table Size",
+   "7.1": "Probing Dynamic Table State"
+  }
+ },
+ "rfc9204": {
+  "title": "QPACK: Field Compression for HTTP/3",
+  "sections": {
+   "2.1": "Encoder",
+   "2.1.2": "Blocked Streams"
+  }
+ },
+ "rfc9000": {
+  "title": "QUIC: A UDP-Based Multiplexed and Secure Transport",
+  "sections": {
+   "2.1": "Stream Types and Identifiers",
+   "12.3": "Packet Numbers",
+   "9": "Connection Migration",
+   "9.3": "Responding to Connection Migration",
+   "14": "Datagram Size",
+   "17.2": "Long Header Packets",
+   "A.3": "Sample Packet Number Decoding Algorithm",
+   "16": "Variable-Length Integer Encoding",
+   "12.4": "Frames and Frame Types",
+   "18.2": "Transport Parameter Definitions",
+   "2.4": "Operations on Streams"
+  }
+ },
+ "rfc9001": {
+  "title": "Using TLS to Secure QUIC",
+  "sections": {
+   "4.1": "Interface to TLS",
+   "5.2": "Initial Secrets",
+   "5.4": "Header Protection",
+   "A.2": "Client Initial"
+  }
+ },
+ "rfc9002": {
+  "title": "QUIC Loss Detection and Congestion Control",
+  "sections": {
+   "6.1": "Acknowledgment-Based Detection",
+   "6.2": "Probe Timeout",
+   "A.10": "Detecting Lost Packets",
+   "5": "Estimating the Round-Trip Time",
+   "7": "Congestion Control",
+   "7.7": "Pacing",
+   "7.6": "Persistent Congestion"
+  }
+ },
+ "rfc9114": {
+  "title": "HTTP/3",
+  "sections": {
+   "3.1": "Discovering an HTTP/3 Endpoint",
+   "7.2": "Frame Definitions",
+   "A.2": "HTTP Frame Types",
+   "7.1": "Frame Layout",
+   "6.2": "Unidirectional Streams"
+  }
+ },
+ "rfc1034": {
+  "title": "Domain names - concepts and facilities",
+  "sections": {
+   "2.2": "DNS design goals",
+   "3.1": "Name space specifications and terminology",
+   "4.3.1": "Queries and responses",
+   "5.3.3": "Algorithm",
+   "5.3.1": "Stub resolvers",
+   "4.3.2": "Algorithm"
+  }
+ },
+ "rfc2308": {
+  "title": "Negative Caching of DNS Queries (DNS NCACHE)",
+  "sections": {
+   "5": "Caching Negative Answers"
+  }
+ },
+ "rfc1035": {
+  "title": "Domain names - implementation and specification",
+  "sections": {
+   "4.1.1": "Header section format",
+   "4.1.4": "Message compression",
+   "3.2.1": "Format"
+  }
+ },
+ "rfc5452": {
+  "title": "Measures for Making DNS More Resilient against Forged Answers",
+  "sections": {
+   "4": "Detailed Description of Spoofing Scenarios",
+   "9.1": "Query Matching Rules"
+  }
+ },
+ "rfc4033": {
+  "title": "DNS Security Introduction and Requirements",
+  "sections": {
+   "3": "Services Provided by DNS Security"
+  }
+ },
+ "rfc4034": {
+  "title": "Resource Records for the DNS Security Extensions",
+  "sections": {
+   "5.1.4": "The Digest Field"
+  }
+ },
+ "rfc6891": {
+  "title": "Extension Mechanisms for DNS (EDNS(0))",
+  "sections": {
+   "6.1.2": "Wire Format"
+  }
+ },
+ "rfc8484": {
+  "title": "DNS Queries over HTTPS (DoH)",
+  "sections": {
+   "4.1": "The HTTP Request"
+  }
+ },
+ "rfc7858": {
+  "title": "Specification for DNS over Transport Layer Security (TLS)",
+  "sections": {
+   "3": "Establishing and Managing DNS-over-TLS Sessions"
+  }
+ },
+ "rfc5321": {
+  "title": "Simple Mail Transfer Protocol",
+  "sections": {
+   "4.2.1": "Reply Code Severities and Theory",
+   "4.5.4.1": "Sending Strategy",
+   "3.3": "Mail Transactions",
+   "4.5.2": "Transparency",
+   "2.3.8": "Lines",
+   "4.2": "SMTP Replies",
+   "4.1.4": "Order of Commands",
+   "4.5.4": "Retry Strategies",
+   "6.1": "Reliable Delivery and Replies by Email"
+  }
+ },
+ "rfc5322": {
+  "title": "Internet Message Format",
+  "sections": {
+   "2.2.3": "Long Header Fields"
+  }
+ },
+ "rfc2045": {
+  "title": "Multipurpose Internet Mail Extensions (MIME) Part One: Format of Internet Message Bodies",
+  "sections": {
+   "6.8": "Base64 Content-Transfer-Encoding",
+   "6.7": "Quoted-Printable Content-Transfer-Encoding"
+  }
+ },
+ "rfc2046": {
+  "title": "Multipurpose Internet Mail Extensions (MIME) Part Two: Media Types",
+  "sections": {
+   "5.1.1": "Common Syntax",
+   "5.1": "Multipart Media Type"
+  }
+ },
+ "rfc3501": {
+  "title": "INTERNET MESSAGE ACCESS PROTOCOL - VERSION 4rev1",
+  "sections": {
+   "2.3.1.1": "Unique Identifier (UID) Message Attribute",
+   "4.3": "String",
+   "7.4.2": "FETCH Response"
+  }
+ },
+ "rfc1939": {
+  "title": "Post Office Protocol - Version 3",
+  "sections": {
+   "5": "The TRANSACTION State"
+  }
+ },
+ "rfc7208": {
+  "title": "Sender Policy Framework (SPF) for Authorizing Use of Domains in Email, Version 1",
+  "sections": {
+   "2.4": "The \"MAIL FROM\" Identity"
+  }
+ },
+ "rfc6376": {
+  "title": "DomainKeys Identified Mail (DKIM) Signatures",
+  "sections": {
+   "3.4": "Canonicalization"
+  }
+ },
+ "rfc7489": {
+  "title": "Domain-based Message Authentication, Reporting, and Conformance (DMARC)",
+  "sections": {
+   "3.1": "Identifier Alignment"
+  }
+ },
+ "rfc8216": {
+  "title": "HTTP Live Streaming",
+  "sections": {
+   "2": "Overview",
+   "4.3.4.2": "EXT-X-STREAM-INF",
+   "6.3.4": "Reloading the Media Playlist File",
+   "6.3.5": "Determining the Next Segment to Load"
+  }
+ },
+ "rfc7871": {
+  "title": "Client Subnet in DNS Queries",
+  "sections": {
+   "7.1": "Originating the Option"
+  }
+ },
+ "rfc4786": {
+  "title": "Operation of Anycast Services",
+  "sections": {
+   "3.1": "General Description",
+   "4.4.1": "Signalling Service Availability"
+  }
+ },
+ "rfc5694": {
+  "title": "Peer-to-Peer (P2P) Architecture: Definition, Taxonomies, Examples, and Applicability",
+  "sections": {
+   "2.1": "Applying the P2P Definition to the DNS",
+   "2.4": "Applying the P2P Definition to BitTorrent",
+   "6": "Architectural Trade-Offs and Guidance"
+  }
+ },
+ "rfc1071": {
+  "title": "Computing the Internet checksum",
+  "sections": {
+   "1": "Introduction",
+   "2": "Calculating the Checksum"
+  }
+ },
+ "rfc1624": {
+  "title": "Computation of the Internet Checksum via Incremental Update",
+  "sections": {
+   "3": "Discussion"
+  }
+ },
+ "rfc3366": {
+  "title": "Advice to link designers on link Automatic Repeat reQuest (ARQ)",
+  "sections": {
+   "1.4": "Commonly-used ARQ Techniques",
+   "1.4.2": "Sliding-Window ARQ",
+   "1.3": "Why Use ARQ?"
+  }
+ },
+ "rfc7323": {
+  "title": "TCP Extensions for High Performance",
+  "sections": {
+   "1.1": "TCP Performance",
+   "5": "PAWS - Protection Against Wrapped Sequences"
+  }
+ },
+ "rfc2018": {
+  "title": "TCP Selective Acknowledgment Options",
+  "sections": {
+   "3": "Sack Option Format"
+  }
+ },
+ "rfc6298": {
+  "title": "Computing TCP's Retransmission Timer",
+  "sections": {
+   "2": "The Basic Algorithm",
+   "5": "Managing the RTO Timer"
+  }
+ },
+ "rfc5681": {
+  "title": "TCP Congestion Control",
+  "sections": {
+   "3.2": "Fast Retransmit/Fast Recovery",
+   "3.1": "Slow Start and Congestion Avoidance"
+  }
+ },
+ "rfc6675": {
+  "title": "A Conservative Loss Recovery Algorithm Based on Selective Acknowledgment (SACK) for TCP",
+  "sections": {
+   "4": "Processing and Acting Upon SACK Information"
+  }
+ },
+ "rfc896": {
+  "title": "Congestion Control in IP/TCP Internetworks",
+  "sections": {}
+ },
+ "rfc2914": {
+  "title": "Congestion Control Principles",
+  "sections": {
+   "5": "A description of congestion collapse",
+   "3.2": "Fairness"
+  }
+ },
+ "rfc3649": {
+  "title": "HighSpeed TCP for Large Congestion Windows",
+  "sections": {
+   "2": "The Problem Description"
+  }
+ },
+ "rfc8312": {
+  "title": "CUBIC for Fast Long-Distance Networks",
+  "sections": {
+   "4.1": "Window Increase Function",
+   "4.2": "TCP-Friendly Region",
+   "4.6": "Fast Convergence"
+  }
+ },
+ "rfc3168": {
+  "title": "The Addition of Explicit Congestion Notification (ECN) to IP",
+  "sections": {
+   "5": "Explicit Congestion Notification in IP",
+   "6.1": "TCP"
+  }
+ },
+ "rfc8257": {
+  "title": "Data Center TCP (DCTCP): TCP Congestion Control for Data Centers",
+  "sections": {
+   "3.3": "Processing Echoed Congestion Indications on the Sender"
+  }
+ },
+ "rfc9330": {
+  "title": "Low Latency, Low Loss, and Scalable Throughput (L4S) Internet Service: Architecture",
+  "sections": {
+   "4": "L4S Architecture Components"
+  }
+ },
+ "rfc5033": {
+  "title": "Specifying New Congestion Control Algorithms",
+  "sections": {
+   "3": "Guidelines"
+  }
+ },
+ "rfc8684": {
+  "title": "TCP Extensions for Multipath Operation with Multiple Addresses",
+  "sections": {
+   "2": "Operation Overview"
+  }
+ },
+ "rfc3746": {
+  "title": "Forwarding and Control Element Separation (ForCES) Framework",
+  "sections": {
+   "4": "Operational Phases"
+  }
+ },
+ "rfc4632": {
+  "title": "Classless Inter-domain Routing (CIDR): The Internet Address Assignment and Aggregation Plan",
+  "sections": {
+   "5.1": "Rules for Route Advertisement",
+   "3.1": "Basic Concept and Prefix Notation"
+  }
+ },
+ "rfc7806": {
+  "title": "On Queuing, Marking, and Dropping",
+  "sections": {
+   "2.2.1": "Definition of a Queuing Algorithm",
+   "2.2.3": "Calendar Queue Models"
+  }
+ },
+ "rfc3246": {
+  "title": "An Expedited Forwarding PHB (Per-Hop Behavior)",
+  "sections": {
+   "1": "Introduction"
+  }
+ },
+ "rfc8290": {
+  "title": "The Flow Queue CoDel Packet Scheduler and Active Queue Management Algorithm",
+  "sections": {
+   "4": "The FQ-CoDel Scheduler"
+  }
+ },
+ "rfc791": {
+  "title": "Internet Protocol",
+  "sections": {
+   "3.1": "Internet Header Format"
+  }
+ },
+ "rfc1191": {
+  "title": "Path MTU discovery",
+  "sections": {
+   "3": "Host specification"
+  }
+ },
+ "rfc8900": {
+  "title": "IP Fragmentation Considered Fragile",
+  "sections": {
+   "3": "Increased Fragility"
+  }
+ },
+ "rfc2131": {
+  "title": "Dynamic Host Configuration Protocol",
+  "sections": {
+   "3.1": "Client-server interaction - allocating a network address",
+   "4.4": "DHCP client behavior"
+  }
+ },
+ "rfc4787": {
+  "title": "Network Address Translation (NAT) Behavioral Requirements for Unicast UDP",
+  "sections": {
+   "4.1": "Address and Port Mapping",
+   "4.3": "Mapping Refresh",
+   "5": "Filtering Behavior"
+  }
+ },
+ "rfc6598": {
+  "title": "IANA-Reserved IPv4 Prefix for Shared Address Space",
+  "sections": {
+   "4": "Use of Shared CGN Space"
+  }
+ },
+ "rfc8200": {
+  "title": "Internet Protocol, Version 6 (IPv6) Specification",
+  "sections": {
+   "3": "IPv6 Header Format",
+   "5": "Packet Size Issues",
+   "4.5": "Fragment Header"
+  }
+ },
+ "rfc4862": {
+  "title": "IPv6 Stateless Address Autoconfiguration",
+  "sections": {
+   "5.5": "Creation of Global Addresses"
+  }
+ },
+ "rfc8305": {
+  "title": "Happy Eyeballs Version 2: Better Connectivity Using Concurrency",
+  "sections": {
+   "3": "Hostname Resolution Query Handling"
+  }
+ },
+ "rfc7426": {
+  "title": "Software-Defined Networking (SDN): Layers and Architecture Terminology",
+  "sections": {
+   "3.1": "Overview",
+   "3": "SDN Layers and Architecture",
+   "4": "SDN Model View"
+  }
+ },
+ "rfc3234": {
+  "title": "Middleboxes: Taxonomy and Issues",
+  "sections": {
+   "2": "A catalogue of middleboxes"
+  }
+ },
+ "rfc3724": {
+  "title": "The Rise of the Middle and the Future of End-to-End: Reflections on the Evolution of the Internet Architecture",
+  "sections": {
+   "2": "A Brief History of the End-to-End Principle",
+   "4": "Whither the End-to-End Principle?"
+  }
+ },
+ "rfc7149": {
+  "title": "Software-Defined Networking: A Perspective from within a Service Provider Environment",
+  "sections": {
+   "3": "Reality Check"
+  }
+ },
+ "rfc8986": {
+  "title": "Segment Routing over IPv6 (SRv6) Network Programming",
+  "sections": {
+   "3": "SRv6 SID"
+  }
+ },
+ "rfc2328": {
+  "title": "OSPF Version 2",
+  "sections": {
+   "1.2": "Definitions of commonly used terms",
+   "16.1": "Calculating the shortest-path tree for an area",
+   "13": "The Flooding Procedure",
+   "3": "Splitting the AS into Areas"
+  }
+ },
+ "rfc2991": {
+  "title": "Multipath Issues in Unicast and Multicast Next-Hop Selection",
+  "sections": {
+   "2": "Concerns"
+  }
+ },
+ "rfc2453": {
+  "title": "RIP Version 2",
+  "sections": {
+   "3.4": "Distance Vector Algorithms",
+   "3.4.3": "Split horizon"
+  }
+ },
+ "rfc1195": {
+  "title": "Use of OSI IS-IS for routing in TCP/IP and dual environments",
+  "sections": {
+   "1": "Introduction: Overview of the Protocol"
+  }
+ },
+ "rfc4456": {
+  "title": "BGP Route Reflection: An Alternative to Full Mesh Internal BGP (IBGP)",
+  "sections": {
+   "6": "Operation",
+   "8": "Avoiding Routing Information Loops"
+  }
+ },
+ "rfc4451": {
+  "title": "BGP MULTI_EXIT_DISC (MED) Considerations",
+  "sections": {
+   "2": "Specification of Requirements"
+  }
+ },
+ "rfc7094": {
+  "title": "Architectural Considerations of IP Anycast",
+  "sections": {
+   "3": "Principles"
+  }
+ },
+ "rfc7908": {
+  "title": "Problem Definition and Classification of BGP Route Leaks",
+  "sections": {
+   "3": "Classification of Route Leaks Based on Documented Events"
+  }
+ },
+ "rfc9234": {
+  "title": "Route Leak Prevention and Detection Using Roles in UPDATE and OPEN Messages",
+  "sections": {
+   "5": "BGP Only to Customer (OTC) Attribute"
+  }
+ },
+ "rfc4264": {
+  "title": "BGP Wedgies",
+  "sections": {
+   "2": "Describing BGP Routing Policy"
+  }
+ },
+ "rfc6811": {
+  "title": "BGP Prefix Origin Validation",
+  "sections": {
+   "2": "Prefix-to-AS Mapping Database"
+  }
+ },
+ "rfc9319": {
+  "title": "The Use of maxLength in the Resource Public Key Infrastructure (RPKI)",
+  "sections": {
+   "4": "Measurements of the RPKI"
+  }
+ },
+ "rfc4272": {
+  "title": "BGP Security Vulnerabilities Analysis",
+  "sections": {
+   "3": "Vulnerabilities and Risks"
+  }
+ },
+ "rfc2992": {
+  "title": "Analysis of an Equal-Cost Multi-Path Algorithm",
+  "sections": {
+   "3": "Comparison to other algorithms"
+  }
+ },
+ "rfc5837": {
+  "title": "Extending ICMP for Interface and Next-Hop Identification",
+  "sections": {
+   "2": "Conventions Used In This Document"
+  }
+ },
+ "rfc3416": {
+  "title": "Version 2 of the Protocol Operations for the Simple Network Management Protocol (SNMP)",
+  "sections": {
+   "4.2.2": "The GetNextRequest-PDU"
+  }
+ },
+ "rfc2863": {
+  "title": "The Interfaces Group MIB",
+  "sections": {
+   "3.1.6": "Counter Size",
+   "6": "Interfaces Group Definitions"
+  }
+ },
+ "rfc3411": {
+  "title": "An Architecture for Describing Simple Network Management Protocol (SNMP) Management Frameworks",
+  "sections": {
+   "3.1": "The Naming of Entities"
+  }
+ },
+ "rfc6241": {
+  "title": "Network Configuration Protocol (NETCONF)",
+  "sections": {
+   "8.3": "Candidate Configuration Capability",
+   "8.4": "Confirmed Commit Capability",
+   "5.1": "Configuration Datastores"
+  }
+ },
+ "rfc6242": {
+  "title": "Using the NETCONF Protocol over Secure Shell (SSH)",
+  "sections": {
+   "4": "Using NETCONF over SSH",
+   "4.2": "Chunked Framing Mechanism"
+  }
+ },
+ "rfc7950": {
+  "title": "The YANG 1.1 Data Modeling Language",
+  "sections": {
+   "4": "YANG Overview",
+   "4.2": "Language Overview"
+  }
+ },
+ "rfc3819": {
+  "title": "Advice for Internet Subnetwork Designers",
+  "sections": {
+   "2": "Maximum Transmission Units (MTUs) and IP Fragmentation",
+   "8.2": "Recovery from Subnetwork Outages"
+  }
+ },
+ "rfc3385": {
+  "title": "Internet Protocol Small Computer System Interface (iSCSI) Cyclic Redundancy Check (CRC)/Checksum Considerations",
+  "sections": {
+   "2": "Error Models and Goals",
+   "5": "Probability of Undetected Errors - Independent Errors"
+  }
+ },
+ "rfc1662": {
+  "title": "PPP in HDLC-like Framing",
+  "sections": {
+   "C.3": "32-bit FCS Computation Method"
+  }
+ },
+ "rfc826": {
+  "title": "An Ethernet Address Resolution Protocol: Or Converting Network Protocol Addresses to 48.bit Ethernet Address for Transmission on Ethernet Hardware",
+  "sections": {}
+ },
+ "rfc5227": {
+  "title": "IPv4 Address Conflict Detection",
+  "sections": {
+   "1.1": "Conventions and Terminology Used in This Document",
+   "2.4": "Ongoing Address Conflict Detection and Address Defense"
+  }
+ },
+ "rfc7348": {
+  "title": "Virtual eXtensible Local Area Network (VXLAN): A Framework for Overlaying Virtualized Layer 2 Networks over Layer 3 Networks",
+  "sections": {
+   "4": "VXLAN",
+   "5": "VXLAN Frame Format"
+  }
+ },
+ "rfc3031": {
+  "title": "Multiprotocol Label Switching Architecture",
+  "sections": {
+   "3.1": "Labels"
+  }
+ },
+ "rfc7938": {
+  "title": "Use of BGP for Routing in Large-Scale Data Centers",
+  "sections": {
+   "3": "Data Center Topologies Overview",
+   "5": "Routing Protocol Design"
+  }
+ },
+ "rfc5416": {
+  "title": "Control and Provisioning of Wireless Access Points (CAPWAP) Protocol Binding for IEEE 802.11",
+  "sections": {
+   "2": "IEEE 802.11 Binding"
+  }
+ },
+ "rfc8578": {
+  "title": "Deterministic Networking Use Cases",
+  "sections": {
+   "6": "Cellular Radio"
+  }
+ },
+ "rfc6459": {
+  "title": "IPv6 in 3rd Generation Partnership Project (3GPP) Evolved Packet System (EPS)",
+  "sections": {
+   "3": "IP over 3GPP GPRS",
+   "2": "3GPP Terminology and Concepts"
+  }
+ },
+ "rfc6275": {
+  "title": "Mobility Support in IPv6",
+  "sections": {
+   "4": "Overview of Mobile IPv6"
+  }
+ },
+ "rfc4919": {
+  "title": "IPv6 over Low-Power Wireless Personal Area Networks (6LoWPANs): Overview, Assumptions, Problem Statement, and Goals",
+  "sections": {
+   "3": "Assumptions"
+  }
+ },
+ "rfc6282": {
+  "title": "Compression Format for IPv6 Datagrams over IEEE 802.15.4-Based Networks",
+  "sections": {
+   "3": "IPv6 Header Compression"
+  }
+ },
+ "rfc2488": {
+  "title": "Enhancing TCP Over Satellite Channels using Standard Mechanisms",
+  "sections": {
+   "2": "Satellite Characteristics"
+  }
+ },
+ "rfc8439": {
+  "title": "ChaCha20 and Poly1305 for IETF Protocols",
+  "sections": {
+   "2.3": "The ChaCha20 Block Function",
+   "2.8": "AEAD Construction",
+   "2.1": "The ChaCha Quarter Round"
+  }
+ },
+ "rfc5116": {
+  "title": "An Interface and Algorithms for Authenticated Encryption",
+  "sections": {
+   "3.1": "Requirements on Nonce Generation"
+  }
+ },
+ "rfc7748": {
+  "title": "Elliptic Curves for Security",
+  "sections": {
+   "6.1": "Curve25519",
+   "5": "The X25519 and X448 Functions",
+   "5.2": "Test Vectors"
+  }
+ },
+ "rfc9180": {
+  "title": "Hybrid Public Key Encryption",
+  "sections": {
+   "4": "Cryptographic Dependencies"
+  }
+ },
+ "rfc2104": {
+  "title": "HMAC: Keyed-Hashing for Message Authentication",
+  "sections": {
+   "2": "Definition of HMAC"
+  }
+ },
+ "rfc6234": {
+  "title": "US Secure Hash Algorithms (SHA and SHA-based HMAC and HKDF)",
+  "sections": {
+   "6.2": "SHA-224 and SHA-256 Processing"
+  }
+ },
+ "rfc4231": {
+  "title": "Identifiers and Test Vectors for HMAC-SHA-224, HMAC-SHA-256, HMAC-SHA-384, and HMAC-SHA-512",
+  "sections": {
+   "4": "Test Vectors"
+  }
+ },
+ "rfc5280": {
+  "title": "Internet X.509 Public Key Infrastructure Certificate and Certificate Revocation List (CRL) Profile",
+  "sections": {
+   "6.1": "Basic Path Validation",
+   "4.2.1.9": "Basic Constraints"
+  }
+ },
+ "rfc8032": {
+  "title": "Edwards-Curve Digital Signature Algorithm (EdDSA)",
+  "sections": {
+   "5.1": "Ed25519ph, Ed25519ctx, and Ed25519"
+  }
+ },
+ "rfc7616": {
+  "title": "HTTP Digest Access Authentication",
+  "sections": {
+   "3": "Digest Access Authentication Scheme"
+  }
+ },
+ "rfc4086": {
+  "title": "Randomness Requirements for Security",
+  "sections": {
+   "3": "Entropy Sources"
+  }
+ },
+ "rfc4880": {
+  "title": "OpenPGP Message Format",
+  "sections": {
+   "2.1": "Confidentiality via Encryption"
+  }
+ },
+ "rfc8551": {
+  "title": "Secure/Multipurpose Internet Mail Extensions (S/MIME) Version 4.0 Message Specification",
+  "sections": {
+   "3.7": "Multiple Operations"
+  }
+ },
+ "rfc8446": {
+  "title": "The Transport Layer Security (TLS) Protocol Version 1.3",
+  "sections": {
+   "1": "Introduction",
+   "5.1": "Record Layer",
+   "6.1": "Closure Alerts",
+   "2": "Protocol Overview",
+   "4.1.4": "Hello Retry Request",
+   "8": "0-RTT and Anti-Replay",
+   "7.1": "Key Schedule",
+   "5.3": "Per-Record Nonce",
+   "4.4.1": "The Transcript Hash",
+   "4.4.4": "Finished",
+   "A.1": "Client",
+   "4.4.3": "Certificate Verify",
+   "4.2.11.2": "PSK Binder",
+   "D.4": "Middlebox Compatibility Mode",
+   "6.2": "Error Alerts",
+   "C.3": "Implementation Pitfalls"
+  }
+ },
+ "rfc5869": {
+  "title": "HMAC-based Extract-and-Expand Key Derivation Function (HKDF)",
+  "sections": {
+   "2": "HMAC-based Key Derivation Function (HKDF)",
+   "A.1": "Test Case 1"
+  }
+ },
+ "rfc4303": {
+  "title": "IP Encapsulating Security Payload (ESP)",
+  "sections": {
+   "3.4.3": "Sequence Number Verification",
+   "2": "Encapsulating Security Payload Packet Format",
+   "3.4": "Inbound Packet Processing"
+  }
+ },
+ "rfc4301": {
+  "title": "Security Architecture for the Internet Protocol",
+  "sections": {
+   "4.1": "Definition and Scope"
+  }
+ },
+ "rfc7296": {
+  "title": "Internet Key Exchange Protocol Version 2 (IKEv2)",
+  "sections": {
+   "1.2": "The Initial Exchanges",
+   "2.6": "IKE SA SPIs and Cookies"
+  }
+ },
+ "rfc7664": {
+  "title": "Dragonfly Key Exchange",
+  "sections": {
+   "3": "The Dragonfly Key Exchange"
+  }
+ },
+ "rfc8018": {
+  "title": "PKCS #5: Password-Based Cryptography Specification Version 2.1",
+  "sections": {
+   "5.2": "PBKDF2"
+  }
+ },
+ "rfc4186": {
+  "title": "Extensible Authentication Protocol Method for Global System for Mobile Communications (GSM) Subscriber Identity Modules (EAP-SIM)",
+  "sections": {
+   "3": "Overview"
+  }
+ },
+ "rfc4890": {
+  "title": "Recommendations for Filtering ICMPv6 Messages in Firewalls",
+  "sections": {
+   "4.3": "Recommendations for ICMPv6 Transit Traffic"
+  }
+ },
+ "rfc6092": {
+  "title": "Recommended Simple Security Capabilities in Customer Premises Equipment (CPE) for Providing Residential IPv6 Internet Service",
+  "sections": {
+   "3": "Detailed Recommendations"
+  }
+ },
+ "rfc5382": {
+  "title": "NAT Behavioral Requirements for TCP",
+  "sections": {
+   "5": "NAT Session Refresh"
+  }
+ },
+ "rfc5722": {
+  "title": "Handling of Overlapping IPv6 Fragments",
+  "sections": {
+   "3": "The Attack",
+   "4": "Node Behavior"
+  }
+ },
+ "rfc4948": {
+  "title": "Report from the IAB workshop on Unwanted Traffic March 9-10, 2006",
+  "sections": {
+   "2": "The Root of All Evils: An Underground Economy"
+  }
+ },
+ "rfc2544": {
+  "title": "Benchmarking Methodology for Network Interconnect Devices",
+  "sections": {
+   "26.1": "Throughput",
+   "26.2": "Latency",
+   "26": "Benchmarking tests:"
+  }
+ },
+ "rfc3828": {
+  "title": "The Lightweight User Datagram Protocol (UDP-Lite)",
+  "sections": {
+   "3.1": "Fields"
+  }
+ },
+ "rfc8238": {
+  "title": "Data Center Benchmarking Terminology",
+  "sections": {
+   "3": "Jitter"
+  }
+ },
+ "rfc4737": {
+  "title": "Packet Reordering Metrics",
+  "sections": {
+   "3": "A Reordered Packet Singleton Metric"
+  }
+ },
+ "rfc3393": {
+  "title": "IP Packet Delay Variation Metric for IP Performance Metrics (IPPM)",
+  "sections": {
+   "2": "A singleton definition of a One-way-ipdv metric"
+  }
+ },
+ "rfc5737": {
+  "title": "IPv4 Address Blocks Reserved for Documentation",
+  "sections": {
+   "3": "Documentation Address Blocks"
+  }
+ },
+ "rfc9312": {
+  "title": "Manageability of the QUIC Transport Protocol",
+  "sections": {
+   "2": "Features of the QUIC Wire Image"
+  }
+ },
+ "rfc9267": {
+  "title": "Common Implementation Anti-Patterns Related to Domain Name System (DNS) Resource Record (RR) Processing",
+  "sections": {
+   "2": "Compression Pointer and Offset Validation"
+  }
+ },
+ "rfc7766": {
+  "title": "DNS Transport over TCP - Implementation Requirements",
+  "sections": {
+   "8": "TCP Message Length Field"
+  }
+ },
+ "rfc8109": {
+  "title": "Initializing a DNS Resolver with Priming Queries",
+  "sections": {
+   "3": "Priming Queries"
+  }
+ },
+ "rfc8020": {
+  "title": "NXDOMAIN: There Really Is Nothing Underneath",
+  "sections": {
+   "2": "Rules"
+  }
+ },
+ "rfc4592": {
+  "title": "The Role of Wildcards in the Domain Name System",
+  "sections": {
+   "2.2": "Existence Rules"
+  }
+ },
+ "rfc3207": {
+  "title": "SMTP Service Extension for Secure SMTP over Transport Layer Security",
+  "sections": {
+   "4.2": "Result of the STARTTLS Command"
+  }
+ },
+ "rfc2047": {
+  "title": "MIME (Multipurpose Internet Mail Extensions) Part Three: Message Header Extensions for Non-ASCII Text",
+  "sections": {
+   "2": "Syntax of encoded-words"
+  }
+ },
+ "rfc9051": {
+  "title": "Internet Message Access Protocol (IMAP) - Version 4rev2",
+  "sections": {
+   "4.3": "String",
+   "6.4.5": "FETCH Command",
+   "2.3.1.1": "Unique Identifier (UID) Message Attribute"
+  }
+ },
+ "rfc7574": {
+  "title": "Peer-to-Peer Streaming Peer Protocol (PPSPP)",
+  "sections": {
+   "5.1": "Merkle Hash Tree Scheme",
+   "2.1": "Example: Joining a Swarm",
+   "3.9": "CHOKE and UNCHOKE"
+  }
+ },
+ "rfc3174": {
+  "title": "US Secure Hash Algorithm 1 (SHA1)",
+  "sections": {
+   "6": "Computing the Message Digest"
+  }
+ },
+ "rfc7363": {
+  "title": "Self-Tuning Distributed Hash Table (DHT) for REsource LOcation And Discovery (RELOAD)",
+  "sections": {
+   "4": "Introduction to Chord"
+  }
+ },
+ "rfc6455": {
+  "title": "The WebSocket Protocol",
+  "sections": {
+   "5.2": "Base Framing Protocol"
+  }
+ },
+ "rfc8701": {
+  "title": "Applying Generate Random Extensions And Sustain Extensibility (GREASE) to TLS Extensibility",
+  "sections": {
+   "1": "Introduction"
+  }
+ },
+ "rfc9170": {
+  "title": "Long-Term Viability of Protocol Extension Mechanisms",
+  "sections": {
+   "3": "Active Use",
+   "4": "Complementary Techniques"
+  }
+ },
+ "rfc6709": {
+  "title": "Design Considerations for Protocol Extensions",
+  "sections": {
+   "4": "Considerations for the Base Protocol"
+  }
+ },
+ "rfc4101": {
+  "title": "Writing Protocol Models",
+  "sections": {
+   "2": "The Purpose of a Protocol Model"
+  }
+ },
+ "rfc3552": {
+  "title": "Guidelines for Writing RFC Text on Security Considerations",
+  "sections": {
+   "5": "Writing Security Considerations Sections"
+  }
+ },
+ "rfc2119": {
+  "title": "Key words for use in RFCs to Indicate Requirement Levels",
+  "sections": {
+   "1": "MUST"
+  }
+ },
+ "rfc5218": {
+  "title": "What Makes for a Successful Protocol?",
+  "sections": {
+   "2": "Initial Success Factors"
+  }
+ },
+ "rfc6528": {
+  "title": "Defending against Sequence Number Attacks",
+  "sections": {
+   "3": "Proposed Initial Sequence Number Generation Algorithm"
+  }
+ },
+ "rfc8985": {
+  "title": "The RACK-TLP Loss Detection Algorithm for TCP",
+  "sections": {
+   "3": "RACK-TLP High-Level Design"
+  }
+ },
+ "rfc2525": {
+  "title": "Known TCP Implementation Problems",
+  "sections": {
+   "2": "KNOWN IMPLEMENTATION PROBLEMS"
+  }
+ },
+ "rfc793": {
+  "title": "Transmission Control Protocol",
+  "sections": {
+   "3.9": "Event Processing"
+  }
+ },
+ "rfc7661": {
+  "title": "Updating TCP to Support Rate-Limited Traffic",
+  "sections": {
+   "4": "A New Congestion Window Validation Method"
+  }
+ },
+ "rfc6582": {
+  "title": "The NewReno Modification to TCP's Fast Recovery Algorithm",
+  "sections": {
+   "3.2": "Specification"
+  }
+ },
+ "rfc6928": {
+  "title": "Increasing TCP's Initial Window",
+  "sections": {
+   "2": "TCP Modification"
+  }
+ },
+ "rfc5166": {
+  "title": "Metrics for the Evaluation of Congestion Control Mechanisms",
+  "sections": {
+   "2": "Metrics"
+  }
+ },
+ "rfc4884": {
+  "title": "Extended ICMP to Support Multi-Part Messages",
+  "sections": {
+   "4": "ICMP Extensibility"
+  }
+ },
+ "rfc815": {
+  "title": "IP datagram reassembly algorithms",
+  "sections": {
+   "3": "Fragment Processing Algorithm"
+  }
+ },
+ "rfc4443": {
+  "title": "Internet Control Message Protocol (ICMPv6) for the Internet Protocol Version 6 (IPv6) Specification",
+  "sections": {
+   "2.3": "Message Checksum Calculation"
+  }
+ },
+ "rfc6890": {
+  "title": "Special-Purpose IP Address Registries",
+  "sections": {
+   "2.2": "Restructuring of the IPv4 and IPv6 Special-Purpose Address Registries"
+  }
+ },
+ "rfc5508": {
+  "title": "NAT Behavioral Requirements for ICMP",
+  "sections": {
+   "4": "ICMP Error Forwarding"
+  }
+ },
+ "rfc2132": {
+  "title": "DHCP Options and BOOTP Vendor Extensions",
+  "sections": {
+   "9.6": "DHCP Message Type"
+  }
+ },
+ "rfc7606": {
+  "title": "Revised Error Handling for BGP UPDATE Messages",
+  "sections": {
+   "2": "Error-Handling Approaches"
+  }
+ },
+ "rfc6793": {
+  "title": "BGP Support for Four-Octet Autonomous System (AS) Number Space",
+  "sections": {
+   "4": "Operations"
+  }
+ },
+ "rfc3414": {
+  "title": "User-based Security Model (USM) for version 3 of the Simple Network Management Protocol (SNMPv3)",
+  "sections": {
+   "2": "Elements of the Model"
+  }
+ },
+ "rfc6325": {
+  "title": "Routing Bridges (RBridges): Base Protocol Specification",
+  "sections": {
+   "2": "RBridges"
+  }
+ },
+ "rfc1952": {
+  "title": "GZIP file format specification version 4.3",
+  "sections": {
+   "8": "Appendix: Sample CRC Code"
+  }
+ },
+ "rfc8448": {
+  "title": "Example Handshake Traces for TLS 1.3",
+  "sections": {
+   "3": "Simple 1-RTT Handshake"
+  }
+ },
+ "rfc9325": {
+  "title": "Recommendations for Secure Use of Transport Layer Security (TLS) and Datagram Transport Layer Security (DTLS)",
+  "sections": {
+   "3.1": "Protocol Versions"
+  }
+ },
+ "rfc1858": {
+  "title": "Security Considerations for IP Fragment Filtering",
+  "sections": {
+   "4": "Overlapping Fragment Attack"
+  }
+ },
+ "rfc7693": {
+  "title": "The BLAKE2 Cryptographic Hash and Message Authentication Code (MAC)",
+  "sections": {
+   "3": "BLAKE2 Processing"
+  }
+ },
+ "rfc6479": {
+  "title": "IPsec Anti-Replay Algorithm without Bit Shifting",
+  "sections": {
+   "2": "Description of New Anti-Replay Algorithm"
+  }
+ }
+}

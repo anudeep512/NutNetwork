@@ -1,0 +1,806 @@
+{
+ "00-2": {
+  "h": "d6e7cd35ba96",
+  "o": " 10 users: overloaded 0.0000% of the time\n 35 users: overloaded 0.0424% of the time\n 60 users: overloaded 3.4209% of the time\n100 users: overloaded 41.6844% of the time"
+ },
+ "00-4": {
+  "h": "07e9e3f04894",
+  "o": "lose nodes 0 and 6:  star 0%  grid 100%"
+ },
+ "00-5": {
+  "h": "4a42bdad2d7c",
+  "o": "ethernet 0..14, ip 14..34, tcp 34..54\npayload: \"GET / HTTP/1.1\\r\\n\""
+ },
+ "00-3": {
+  "h": "80c2268d4259",
+  "o": "through transit: 4 links\nafter peering:   2 links"
+ },
+ "00-1": {
+  "h": "7e9e81b451c2",
+  "o": "DSL    download   8.3 s   upload  57.1 s\ncable  download   0.7 s   upload  10.0 s\nfibre  download   0.4 s   upload   0.4 s"
+ },
+ "00-0": {
+  "h": "9c5bfa501832",
+  "o": "HI anudeep\nERR expected HELLO"
+ },
+ "01-0": {
+  "h": "aeaeddc337f1",
+  "o": "10 Mb/s, 100 m    transmission  1.2000 ms  propagation   0.0005 ms\n10 Mb/s, 5000 km  transmission  1.2000 ms  propagation  25.0000 ms\n1 Gb/s, 5000 km   transmission  0.0120 ms  propagation  25.0000 ms"
+ },
+ "01-4": {
+  "h": "653f4d2732a8",
+  "o": "segment   +20 =   21 bytes\ndatagram  +20 =   41 bytes\nframe     +14 =   55 bytes\nmessage of 1: 1.8% of the frame is your data\n\nsegment   +20 = 1480 bytes\ndatagram  +20 = 1500 bytes\nframe     +14 = 1514 bytes\nmessage of 1460: 96.4% of the frame is your data"
+ },
+ "01-5": {
+  "h": "f32979822b6c",
+  "o": "quiet server:            real user accepted = true\nunder flood:             real user accepted = false\nunder flood + cookies:   real user accepted = true"
+ },
+ "01-3": {
+  "h": "4e1fb3ad8945",
+  "o": "(\"core\", 0.5)\n(\"home\", 2.0)"
+ },
+ "01-2": {
+  "h": "5183adb4aded",
+  "o": "1  home-router    1.1 ms\n2  isp-core      47.0 ms\n3  ix-switch     15.3 ms\n4  server        17.1 ms"
+ },
+ "01-1": {
+  "h": "d1a02ed0d4b7",
+  "o": "load  50%  average wait  0.50 packet times\nload  80%  average wait  1.97 packet times\nload  90%  average wait  4.43 packet times\nload  95%  average wait  9.66 packet times"
+ },
+ "02-1": {
+  "h": "bcbe15d66b91",
+  "o": "packet  UDP-style  TCP-style\n     1      10 ms      10 ms\n     2      20 ms      20 ms\n     3     130 ms     130 ms\n     4      40 ms     130 ms\n     5      50 ms     130 ms"
+ },
+ "02-3": {
+  "h": "57b100957509",
+  "o": "you sent 11 bytes"
+ },
+ "02-2": {
+  "h": "d497af68967e",
+  "o": "first read:  4 bytes \"0123\"\nsecond read: 6 bytes \"second\"  (the other 6 bytes were lost)\nport 80 on the wire: [00, 50], wrong way round: [50, 00]"
+ },
+ "02-0": {
+  "h": "ee0deae3885e",
+  "o": "resolved to 127.0.0.1:80\nserver sees the client's own address: true\naccepted socket shares the server's port: true"
+ },
+ "02-4": {
+  "h": "21cca7023558",
+  "o": "nothing sent yet: WouldBlock\nthe kernel took some data, then said WouldBlock: true"
+ },
+ "03-1": {
+  "h": "62fb62ab36d3",
+  "o": "fresh 2000  persistent 1100  six parallel 300  pipelined 200"
+ },
+ "03-2": {
+  "h": "d2f7524cc624",
+  "o": "body \"Wikipedia.\", next message starts at byte 25\nincomplete input: None"
+ },
+ "03-4": {
+  "h": "3d2cfa45f412",
+  "o": "t=30  server has v7: from cache, no network\nt=90  server has v7: asked: 304, reuse stored body\nt=100 server has v8: from cache, no network\nt=200 server has v8: asked: 200, new body"
+ },
+ "04-1": {
+  "h": "dc85691f0094",
+  "o": "  10 -> [10] -> 10\n  31 -> [31, 0] -> 31\n1337 -> [31, 154, 10] -> 1337"
+ },
+ "04-2": {
+  "h": "2bc0cfa669ff",
+  "o": "[25] = (37, 1)\n[7b, bd] = (15293, 2)\n[9d, 7f, 3e, 7d] = (494878333, 4)\nstream 0: opened by client, two-way\nstream 1: opened by server, two-way\nstream 2: opened by client, one-way\nstream 3: opened by server, one-way\nstream 4: opened by client, two-way"
+ },
+ "03-3": {
+  "h": "ba574a85a1da",
+  "o": "shop.example.com  /cart/1  send = true\nevilexample.com   /cart/1  send = false\nexample.com       /cartoon send = false"
+ },
+ "04-0": {
+  "h": "4511c0561957",
+  "o": "first header: [00, 00, 05, 00, 00, 00, 00, 00, 01]\n{1: \"slow answer\", 3: \"quick\"}"
+ },
+ "03-0": {
+  "h": "85971a3f5ee4",
+  "o": "HTTP/1.1 200 OK\nContent-Length: 23\nConnection: close\n\nyou asked for /logo.png"
+ },
+ "04-4": {
+  "h": "ec3e5b60f266",
+  "o": "stream type 0\nframe type 0x4 (SETTINGS), 3 bytes\nframe type 0x21 (unknown, must be ignored), 2 bytes"
+ },
+ "04-3": {
+  "h": "f075bbcbff17",
+  "o": "[]\n[(2, \"too old\")]\n[(2, \"3 or more behind\")]"
+ },
+ "06-0": {
+  "h": "d07e594d66b2",
+  "o": "MAIL FROM:<a@x>      -> 503 bad sequence of commands\nEHLO x               -> 250 hello\nMAIL FROM:<a@x>      -> 250 sender ok\nDATA                 -> 503 bad sequence of commands\nRCPT TO:<nobody@y>   -> 550 no such user\nRCPT TO:<b@y>        -> 250 recipient ok\nDATA                 -> 354 go ahead"
+ },
+ "06-3": {
+  "h": "dd485f4a63ac",
+  "o": "head \"* 3 FETCH (UID 104 BODY[TEXT] \"\nliteral \"bye :-)\\r\\n\"\nrest \")\\r\\na1 OK done\\r\\n\""
+ },
+ "06-4": {
+  "h": "47191a84e849",
+  "o": "subject:hello world\nown server:            pass\nbulk mailer, no DKIM:  fail\nbulk mailer + DKIM:    pass"
+ },
+ "06-2": {
+  "h": "af01be8e0435",
+  "o": "TWFu TWE= TQ==\ncaf=C3=A9 =3D nice\n3000 bytes become 4000 characters"
+ },
+ "06-1": {
+  "h": "6d13c6864302",
+  "o": "\"hi\\r\\n..hidden\\r\\nbye\\r\\n.\\r\\n\"\nstrict server ends the message at byte   Some(42)\ngenerous server ends the message at byte Some(5)"
+ },
+ "05-4": {
+  "h": "1da3c876aa6d",
+  "o": "[00, 00, 29, 04, d0, 00, 00, 80, 00, 00, 00]\nGET /dns-query?dns=AAABAAABAAAAAAAAB2V4YW1wbGUDY29tAAABAAE"
+ },
+ "07-0": {
+  "h": "9f4c098205d9",
+  "o": "start with 1 s buffered: waited 0 s, stalled 2 s\nstart with 4 s buffered: waited 2 s, stalled 0 s"
+ },
+ "05-1": {
+  "h": "e83f3cd1d41c",
+  "o": "  root says: ask com-server\n  com-server says: ask ns1.example.com\ncold cache: (\"93.184.215.14\", 3)\nexample.com's server cached: (\"93.184.215.14\", 1)"
+ },
+ "07-1": {
+  "h": "91130fb38b98",
+  "o": "throughput [5.0, 5.0, 5.0, 5.0, 0.4, 0.4, 0.4, 5.0] stalled 30.0 s\nbuffer     [1.0, 1.0, 2.5, 2.5, 0.4, 0.4, 1.0, 1.0] stalled 3.0 s\ncareful    [1.0, 1.0, 2.5, 2.5, 0.4, 0.4, 0.4, 1.0] stalled 3.0 s"
+ },
+ "05-0": {
+  "h": "111ca1cfe51a",
+  "o": "[\n    \"www.shop.in CNAME shop.cdn.net\",\n    \"shop.cdn.net A 203.0.113.7\",\n]\n[\"nope.shop.in: no such name\"]"
+ },
+ "05-2": {
+  "h": "73d4dc3a48f6",
+  "o": "is reply: true, truncated: false\nSome(\"example.com\") Some(\"mail.example.com\")\npointer to itself: None"
+ },
+ "05-3": {
+  "h": "8f689ba4f22a",
+  "o": "ID only (16 bits):        78.3%\nID + random port (32):    0.0023%\namplification: 10 Mb/s of queries becomes 500 Mb/s at the victim"
+ },
+ "07-2": {
+  "h": "3e3e8e6d3ce7",
+  "o": "ISP resolver: sent to Hyderabad, round trip about 1 ms\nfar resolver: sent to Paris, round trip about 77 ms\nclient address known: sent to Hyderabad"
+ },
+ "07-4": {
+  "h": "a7accd9a76f2",
+  "o": "peers   client-server      p2p   (hours)\n   10            1.0     0.50\n  100           10.0     0.91\n 1000          100.0     0.99\n10000         1000.0     1.00"
+ },
+ "08-0": {
+  "h": "fca76962370d",
+  "o": "UDP app sees: [\"one\", \"four\", \"three\"]\n  segment 0 arrives, TCP app has [\"one\"]\n  segment 3 arrives, TCP app has [\"one\"]\n  segment 2 arrives, TCP app has [\"one\"]\n  segment 1 arrives, TCP app has [\"one\", \"two\", \"three\", \"four\"]"
+ },
+ "08-3": {
+  "h": "94eb3b375616",
+  "o": "checksum b861, receiver's sum ffff\nafter TTL change b961, receiver's sum ffff\ntwo words swapped: receiver's sum ffff, error not noticed"
+ },
+ "08-2": {
+  "h": "b20c71a64234",
+  "o": "50000 -> 53: \"hi\"\nSome(\"length field is wrong\")"
+ },
+ "07-3": {
+  "h": "3667d91c12d9",
+  "o": "push hits 56%, pull (LRU) hits 39%"
+ },
+ "08-1": {
+  "h": "fb211b2f6178",
+  "o": "connection 1\nconnection 2\nlistener\nRST: port closed"
+ },
+ "09-2": {
+  "h": "1e6e2912ab73",
+  "o": "sent 0..=3, cumulative ACK says next is 2\n  timeout: go back to 2\nsent 2..=5, cumulative ACK says next is 6\nsent 6..=9, cumulative ACK says next is 6\n  timeout: go back to 6\nsent 6..=9, cumulative ACK says next is 10\n16 transmissions for 10 packets"
+ },
+ "10-1": {
+  "h": "032d79bc3589",
+  "o": "sample 100 ms  srtt 100.0  var 50.0  timeout 300.0\nsample 100 ms  srtt 100.0  var 37.5  timeout 250.0\nsample 100 ms  srtt 100.0  var 28.1  timeout 212.5\nsample 100 ms  srtt 100.0  var 21.1  timeout 184.4\nsample 250 ms  srtt 118.8  var 53.3  timeout 332.0\nsample 100 ms  srtt 116.4  var 44.7  timeout 295.1\nsample 100 ms  srtt 114.4  var 37.6  timeout 264.8\nsample 100 ms  srtt 112.6  var 31.8  timeout 239.7"
+ },
+ "10-3": {
+  "h": "acee745b181b",
+  "o": "t=0: program read 0, window 8, sender sends 4\nt=1: program read 0, window 4, sender sends 4\nt=2: program read 0, window 0, sender sends 0  (probe)\nt=3: program read 6, window 6, sender sends 4\nt=4: program read 0, window 2, sender sends 2\nt=5: program read 2, window 2, sender sends 2\nt=6: program read 8, window 8, sender sends 4\ntotal 20 KB"
+ },
+ "09-3": {
+  "h": "b975f09e8c6a",
+  "o": " 4 sequence numbers: largest safe window 2\n 8 sequence numbers: largest safe window 4\n16 sequence numbers: largest safe window 8"
+ },
+ "09-0": {
+  "h": "277c06351371",
+  "o": "delivered [\"a\", \"b\", \"c\", \"d\", \"e\"] using 8 transmissions, 3 rounds repeated"
+ },
+ "10-0": {
+  "h": "0bb02f8aba63",
+  "o": "C -> S  S   seq=100 ack=0 len=0\nS -> C  SA  seq=700 ack=101 len=0\nC -> S  A   seq=101 ack=701 len=0\nC -> S  PA  seq=101 ack=701 len=5\nS -> C  PA  seq=701 ack=106 len=6\nC -> S  FA  seq=106 ack=707 len=0\nS -> C  A   seq=707 ack=107 len=0"
+ },
+ "10-2": {
+  "h": "192c080bea2a",
+  "o": "segment 1000 arrives, ack 2000\nsegment 3000 arrives, ack 2000  duplicate #1\nsegment 4000 arrives, ack 2000  duplicate #2\nsegment 5000 arrives, ack 2000  duplicate #3\n  fast retransmit of 2000\nsegment 6000 arrives, ack 2000  duplicate #4\nsegment 2000 arrives, ack 7000"
+ },
+ "10-4": {
+  "h": "d42feface72b",
+  "o": "closes first: Closed > SynSent > Established > FinWait1 > FinWait2 > TimeWait > Closed\ncloses second: Closed > SynSent > Established > CloseWait > LastAck > Closed"
+ },
+ "09-1": {
+  "h": "23670fa63fec",
+  "o": "window     1: link used    0.027%  throughput    0.27 Mb/s\nwindow   100: link used    2.666%  throughput   26.66 Mb/s\nwindow  1000: link used   26.660%  throughput  266.60 Mb/s\nwindow  3751: link used  100.000%  throughput 1000.00 Mb/s\nwindow  5000: link used  100.000%  throughput 1000.00 Mb/s"
+ },
+ "11-3": {
+  "h": "f60f577f4ec4",
+  "o": "marked   Reno+ECN   DCTCP\n    0%     101.0    101.0\n   10%      50.5    100.7\n   10%      25.2    100.1\n   10%      12.6     99.2\n    0%      13.6    100.2\n   10%       6.8     99.1\n   10%       3.4     97.8\n   10%       1.7     96.3"
+ },
+ "11-2": {
+  "h": "53d01b237e3d",
+  "o": "  t   CUBIC   Reno with 100 ms RTT\n  0     700     500\n  2     858     520\n  4     947     540\n  8     999     580\n  9    1000     590\n 12    1010     620"
+ },
+ "11-1": {
+  "h": "011b02469afe",
+  "o": "Tahoe [1, 2, 4, 8, 9, 10, 11, 12, 1, 2, 4, 6, 7, 8, 9]\nReno  [1, 2, 4, 8, 9, 10, 11, 12, 6, 7, 8, 9, 10, 11, 12]"
+ },
+ "11-4": {
+  "h": "e5c15dc1eba9",
+  "o": "round   0:  90.0  10.0  fairness 0.610\nround  50:  57.2  37.2  fairness 0.957\nround 100:  47.6  42.6  fairness 0.997\nround 150:  43.6  42.4  fairness 1.000\nround 200:  41.2  40.8  fairness 1.000\none flow against nine opened by a single app: that app gets 90%"
+ },
+ "12-4": {
+  "h": "be579ce4cce1",
+  "o": "order so far ABBBBB           bytes A=1500 B=1500\norder so far ABBBBBABBBBB     bytes A=3000 B=3000\norder so far ABBBBBABBBBBA    bytes A=4500 B=3000"
+ },
+ "13-0": {
+  "h": "1750d1885577",
+  "o": "offset   0  bytes 1480  more true\noffset 185  bytes 1480  more true\noffset 370  bytes 1020  more false\nout of order: Some(3980)\none lost:     None"
+ },
+ "12-1": {
+  "h": "fd86587c235d",
+  "o": "10.1.2.3 -> port 2\n10.9.9.9 -> port 1\n8.8.8.8 -> port 9"
+ },
+ "12-5": {
+  "h": "f5c3e1d4448c",
+  "o": "drops at [180, 280, 351, 409, 459] ms"
+ },
+ "11-0": {
+  "h": "7aea842acc7d",
+  "o": "offered   useful   wasted on hop 1\n     40     40.0          0.0\n     50     50.0          0.0\n     80     50.0         30.0\n    150     40.0         60.0\n    400     20.0         80.0"
+ },
+ "12-3": {
+  "h": "87b798a05fbf",
+  "o": "home uplink: RTT x C = 0.31 MB, divided by sqrt(N) = 0.31 MB\ncore link: RTT x C = 312.50 MB, divided by sqrt(N) = 3.12 MB\na full 1 MB buffer at 2 Mb/s delays every packet by 4.0 s"
+ },
+ "12-0": {
+  "h": "03d69a33b25f",
+  "o": "packet to 10.2: port 2\nlink on port 2 fails, table not updated yet\npacket to 10.2: port 2 (sent into a dead link)\npacket to 10.2: port 1"
+ },
+ "12-2": {
+  "h": "93ed12213644",
+  "o": "single queue per input: 60% of capacity\none queue per output:   close to 100%, because a blocked packet no longer hides the others"
+ },
+ "13-1": {
+  "h": "760d13a0303a",
+  "o": "network 10.1.0.0  mask 255.255.240.0  last 10.1.15.255  usable hosts 4094\n10.1.14.9: same subnet, send directly\n10.1.16.9: other subnet, send to the router"
+ },
+ "13-3": {
+  "h": "413ab2ae0cf1",
+  "o": "192.0.2.33 through NAT64: 64:ff9b::c000:221\naddress from prefix + MAC: 2001:db8:1:2:5054:ff:fe12:3456\nsame address: true"
+ },
+ "14-4": {
+  "h": "28b0cb372110",
+  "o": "[(\"src\", 12345), (\"dst\", 53), (\"len\", 12), (\"sum\", 43981)]\n[(\"version\", 1), (\"priority\", 7), (\"flow\", 300)]"
+ },
+ "14-0": {
+  "h": "deb1ccffa41d",
+  "o": "dst 10.0.0.5   port 22  -> drop\ndst 10.0.0.5   port 80  -> forward(3)\ndst 8.8.8.8    port 53  -> to controller\nhit counters [1, 1, 1]"
+ },
+ "14-1": {
+  "h": "a1633e6bc510",
+  "o": "host 10 to port 80: balancer -> server A, firewall -> allow\nhost 11 to port 80: balancer -> server B, firewall -> allow\nhost 12 to port 22: balancer -> drop, firewall -> drop\nreply to a connection opened from inside: drop"
+ },
+ "14-2": {
+  "h": "3a30a5f7c2fc",
+  "o": "link 1: link check ok = true\nrouter: memory error, nobody notices\nlink 2: link check ok = true\nend-to-end check ok = false"
+ },
+ "13-2": {
+  "h": "8c46b40778aa",
+  "o": "10.0.0.1:3345 leaves as port 3345\n10.0.0.2:3345 leaves as port 3346\nreply to 3346 goes to 10.0.0.2:3345\nstranger to 8080: no entry: dropped"
+ },
+ "14-3": {
+  "h": "f5fefe4676d5",
+  "o": "rules towards s2: {1: 2, 2: 2, 3: 2, 4: 1}\nPORT_STATUS: link s1-s2 is down\nFLOW_MOD to s1: reach s2 through s4\nFLOW_MOD to s4: reach s2 through s3"
+ },
+ "15-0": {
+  "h": "0d30483a10e1",
+  "o": "round 1: everyone moves to path 1, load is now [0, 100]\nround 2: everyone moves to path 0, load is now [100, 0]\nround 3: everyone moves to path 1, load is now [0, 100]\nround 4: everyone moves to path 0, load is now [100, 0]\nfixed costs: no swinging, and the operator splits the load on purpose"
+ },
+ "15-2": {
+  "h": "0bf6bbf1dc79",
+  "o": "plain:\n  round 1: B=3 C=4\n  round 2: B=5 C=6\n  round 3: B=7 C=8\n  round 4: B=9 C=10\n  gave up after 8 rounds\npoisoned reverse:\n  round 1: B=16 C=16\n  gave up after 1 round"
+ },
+ "15-1": {
+  "h": "46841a47d09c",
+  "o": "to A: cost 0, first hop []\nto B: cost 2, first hop ['B']\nto C: cost 3, first hop ['D']\nto D: cost 1, first hop ['D']\nto E: cost 2, first hop ['D']\nto F: cost 4, first hop ['D']"
+ },
+ "15-3": {
+  "h": "86024e268fb1",
+  "o": "versions now {1: 7, 2: 7, 3: 7, 4: 7, 5: 7}\n8 copies sent, 4 ignored as already known"
+ },
+ "16-4": {
+  "h": "6f0289f49aeb",
+  "o": "owner         path [64500]: valid: accept\nhijack /24    path [666]: INVALID: reject\nforged path   path [666, 64500]: valid: accept\nsomeone else  path [7]: not found: accept"
+ },
+ "16-0": {
+  "h": "bb03e30a01d0",
+  "o": "AS2 reaches 138.16.64.0/22 through [3]\nAS1 reaches 138.16.64.0/22 through [2, 3]\nAS4 reaches 138.16.64.0/22 through [1, 2, 3]\nAS2: my own number is in [4, 1, 2, 3], drop it"
+ },
+ "16-3": {
+  "h": "cfb4d46056fa",
+  "o": "learned from -> told to   Customer  Peer  Provider   local pref\nCustomer                      true  true      true          300\nPeer                          true false     false          200\nProvider                      true false     false          100\na route from a provider, sent to a provider: ROUTE LEAK"
+ },
+ "16-2": {
+  "h": "eb13c1821e99",
+  "o": "India -> Some(\"Mumbai\"), France -> Some(\"Paris\")\nMumbai withdraws: India -> Some(\"Singapore\")\nall sites withdraw: India -> None  (even the DNS servers in that prefix are unreachable)"
+ },
+ "17-1": {
+  "h": "c50c2dc0ca36",
+  "o": "classic: [\"A\", \"C1\", \"B2\", \"D\"]\nparis, flow 40000: [\"A\", \"B1\", \"B2\", \"D\"]\nparis, flow 40001: [\"A\", \"B1\", \"B2\", \"D\"]\nparis, flow 40002: [\"A\", \"C1\", \"C2\", \"D\"]\nparis, flow 40003: [\"A\", \"C1\", \"C2\", \"D\"]"
+ },
+ "16-1": {
+  "h": "afd1333458c3",
+  "o": "best is B because of nearest next hop (hot potato)\nbest is B because of nearest next hop (hot potato)\nbest is A because of AS path length"
+ },
+ "17-0": {
+  "h": "b51f024d0a39",
+  "o": "port unreachable: about protocol 17 from port 40000 to 9999\ntoo big, DF was set, next MTU 1400: about protocol 17 from port 40000 to 9999\necho request"
+ },
+ "17-2": {
+  "h": "4167368cae4d",
+  "o": "[2b, 06, 01, 04, 01, 94, 78]\nrate 16.0 Mb/s\n32-bit counter wraps after 3.4 s at 10 Gb/s"
+ },
+ "18-0": {
+  "h": "2016ff4beff2",
+  "o": "Wi-Fi     frame laptop -> router carries IP[10.0.0.1 -> 8.8.8.8]\nEthernet  frame router -> ISP carries IP[10.0.0.1 -> 8.8.8.8]\nfibre     frame ISP -> core carries IP[10.0.0.1 -> 8.8.8.8]\narrives without link retries: 90%\nwith 3 tries on Wi-Fi only:   99.9%"
+ },
+ "18-1": {
+  "h": "5f074ca347be",
+  "o": "remainder of 101110 by 1001: 011\ncrc32(\"123456789\") = cbf43926\nswapped bytes noticed: true"
+ },
+ "17-3": {
+  "h": "b64413ae10ad",
+  "o": "rejected, nothing changed: mtu 90000 outside 68..9216  -> running Cfg { mtu: 1500, address: \"10.0.0.1/24\" }\nnot confirmed in time, rolled back  -> running Cfg { mtu: 1500, address: \"10.0.0.1/24\" }\ncommitted  -> running Cfg { mtu: 9000, address: \"10.0.0.1/24\" }"
+ },
+ "18-5": {
+  "h": "73a5d01d99a7",
+  "o": " 4 spines: 3.0:1 oversubscribed, one spine down leaves 75%\n 8 spines: 1.5:1 oversubscribed, one spine down leaves 88%\n12 spines: 1.0:1 oversubscribed, one spine down leaves 92%\n2 big flows on 8 paths: 87.5% chance of no collision\n4 big flows on 8 paths: 41.0% chance of no collision\n8 big flows on 8 paths: 0.2% chance of no collision"
+ },
+ "18-4": {
+  "h": "99ec98ba1bc1",
+  "o": "header [08, 00, 00, 00, 00, 13, 89, 00]\nvni 5001, \"inner ethernet frame\"\noverhead 50 bytes: with an outer MTU of 1500 the inner MTU is 1450\nMPLS label word for label 17, last label, ttl 64: 00011140"
+ },
+ "18-6": {
+  "h": "db07a1e73c6d",
+  "o": "got: address -> router MAC -> server IP -> connection -> page\nARP fails: no router MAC, so you never get the page\nDNS fails: no server IP, so you never get the page"
+ },
+ "18-3": {
+  "h": "04cb24ba82a6",
+  "o": "A -> B out of [2, 3] (unknown: flood, but not into VLAN 20)\nB -> A out of [1]\nA -> B out of [2]\nD -> A out of [] (A is unknown in VLAN 20)"
+ },
+ "18-2": {
+  "h": "06b8aacb382b",
+  "o": "slotted ALOHA, best p = 1/n\n    2 nodes: 50.0% of slots succeed\n   10 nodes: 38.7% of slots succeed\n  100 nodes: 37.0% of slots succeed\nfixed backoff  : 30 nodes still stuck\ngrowing backoff: all done after 173 slots"
+ },
+ "20-2": {
+  "h": "a71fc5518aa9",
+  "o": "forgery accepted by the naive MAC: true\nthe same trick against HMAC:       false\na 16-bit hash has a 50% chance of a collision after only 302 messages"
+ },
+ "20-3": {
+  "h": "027bc5b21ac2",
+  "o": "Ok(())\nErr(\"issuer Inter is missing\")\nErr(\"evil.example may not sign certificates\")"
+ },
+ "20-4": {
+  "h": "b6310ce52d76",
+  "o": "replay without a nonce accepted: true\nfresh answer accepted:           true\nold answer against a new nonce:  false\nreflected answer works if names are left out: true"
+ },
+ "20-0": {
+  "h": "7d9a96060ce8",
+  "o": "decrypts: \"pay bob 100\"\nnonce reused, attacker knows one text and gets the other: \"pay eve 999\"\nbits flipped without a tag to notice: \"pay bob 900\""
+ },
+ "20-1": {
+  "h": "bb0db3da6401",
+  "o": "public 8 and 19, shared secret 2 = 2\nattacked: Alice has 18, Bob has 7, Mallory knows 18 and 7\nRSA: 65 becomes 2790, and decrypts to 65"
+ },
+ "19-3": {
+  "h": "717cc6717e4a",
+  "o": "no link repair:        2.0 Mb/s of 50\nup to 3 tries:        50.0 Mb/s of 50\ntriangle routing:    240 ms one way instead of 5"
+ },
+ "19-0": {
+  "h": "9d4d43dd04cb",
+  "o": "150 Mb/s, one frame           real rate  44.5 Mb/s (30% of the air is data)\n150 Mb/s, 20 frames together  real rate 134.1 Mb/s (89% of the air is data)\n6 Mb/s, one frame             real rate   5.5 Mb/s (91% of the air is data)\nfast and slow station taking turns: both get 4.9 Mb/s"
+ },
+ "21-2": {
+  "h": "e1744c78c120",
+  "o": "good guess, 1 round trip:   [\"ServerHello\", \"EncryptedExtensions\", \"Certificate\", \"CertificateVerify\", \"Finished\"]\nbad guess, 2 round trips:   [\"HelloRetryRequest: send me a secp256r1 share\"]\nnothing in common:          [\"alert: handshake_failure\"]\nTCP + TLS 1.2    request leaves after 240 ms at 80 ms round trip\nTCP + TLS 1.3    request leaves after 160 ms at 80 ms round trip\nQUIC             request leaves after  80 ms at 80 ms round trip\nQUIC with 0-RTT  request leaves after   0 ms at 80 ms round trip"
+ },
+ "19-4": {
+  "h": "31987bde2df9",
+  "o": "wake every  0.1 s: average 0.2419 mA, battery lasts    38 days\nwake every    1 s: average 0.0260 mA, battery lasts   353 days\nwake every   10 s: average 0.0044 mA, battery lasts  2084 days\ngeostationary: at least 477 ms round trip (up, down, and back)\nlow orbit: at least 7 ms round trip (up, down, and back)"
+ },
+ "21-0": {
+  "h": "a0b1c3a80e47",
+  "o": "sent: key packet 937, body [07, 7d, da, db].., signature 131\nBob reads \"meet at ten\", signature valid: true\nsignature valid for a changed text: false"
+ },
+ "19-2": {
+  "h": "d0b5074e1694",
+  "o": "[30, ff, 00, 02, 00, 00, 00, 4d, 49, 50]\nbefore moving: tunnel 77 to gNB-1\nafter moving:  tunnel 77 to gNB-2  (same address for the phone)"
+ },
+ "19-1": {
+  "h": "887b29feb435",
+  "o": "best signal        near 18.45 middle 2.10 edge 0.00  total 20.56\nround robin        near  6.68 middle 3.35 edge 0.67  total 10.69\nproportional fair  near  8.97 middle 4.49 edge 0.90  total 14.36"
+ },
+ "21-1": {
+  "h": "3bed0358b14b",
+  "o": "untouched: [\"pay 100\", \"to bob\"] complete\nreordered: [] then ALERT: bad record at position 0\ncut:       [\"pay 100\"] but cut off: no close_notify"
+ },
+ "22-0": {
+  "h": "fc559a422852",
+  "o": "  1: new, window moves\n  2: new, window moves\n  5: new, window moves\n  3: late but new: accept\n  5: seen before: drop\n  3: seen before: drop\n200: new, window moves\n137: late but new: accept\n136: too old: drop"
+ },
+ "22-2": {
+  "h": "7826b66f5134",
+  "o": "recorded: anonce 111, snonce 222, mic 123335549c18c126\noffline guess password   no\noffline guess 12345678   no\noffline guess qwertyui   no\noffline guess sunshine1  FOUND\nWEP: 24-bit nonce at 1000 packets/s repeats for certain after 4.7 hours"
+ },
+ "21-3": {
+  "h": "98a96965f2ed",
+  "o": "c hs traffic: 6043d2c36f5b2c55\ns hs traffic: 8f2f273db266ee8c\nsame label, one changed handshake byte: c7c4649fff5eb0ac\nrecord   0: nonce ends in [00, 0b, 30]\nrecord   1: nonce ends in [00, 0b, 31]\nrecord 256: nonce ends in [00, 0a, 30]"
+ },
+ "22-1": {
+  "h": "697c2e39889d",
+  "o": "send to [10, 0, 0, 2]: peer Some(\"A\")\nsend to [192, 168, 7, 9]: peer Some(\"B\")\nsend to [8, 8, 8, 8]: peer None\nfrom B claiming [192, 168, 7, 9]: accept\nfrom A claiming [192, 168, 7, 9]: drop"
+ },
+ "22-3": {
+  "h": "099297917fc4",
+  "o": "you open a connection:        true\nits answer:                   true\nattack from port 443, stateless filter: true, stateful: false\nvisitor to the web server:    true"
+ },
+ "22-4": {
+  "h": "6689af229106",
+  "o": "packet by packet: false\nafter reassembly: true\nfalse positive rate 1.00%: 10 real and 10000 false alarms, so 0.1% of alarms are real\nfalse positive rate 0.01%: 10 real and 100 false alarms, so 9.0% of alarms are real"
+ },
+ "30-3": {
+  "h": "64d2c3901ebf",
+  "o": "perfect      [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]\nloss 20%     [1, 2, 4, 6, 8, 11, 12]\nreorder 30%  [2, 3, 1, 4, 5, 6, 9, 7, 8, 11, 10, 12]\nall of it    [2, 1, 4, 6, 6, 8, 11, 11, 12]\nsame seed, same faults: true, other seed: [1, 3, 3, 5, 8, 6, 9, 9, 10, 11]"
+ },
+ "30-2": {
+  "h": "31db7938f5c4",
+  "o": "wait, then send  901 requests, average 2.1 ms, p50 1, p99 1 ms\nfixed schedule   1000 requests, average 51.5 ms, p50 1, p99 901 ms"
+ },
+ "30-5": {
+  "h": "634e76394039",
+  "o": "in : [10, 9, 0, 1] -> [10, 9, 0, 2] type 8\nanswered: true\nout: [10, 9, 0, 2] -> [10, 9, 0, 1] type 0, checksums ok: true"
+ },
+ "30-0": {
+  "h": "992ecd696fae",
+  "o": "file has 66 bytes\n10.000500 4 bytes, starts [45, 00]\n10.000900 6 bytes, starts [60, 00]"
+ },
+ "30-4": {
+  "h": "8d400256a478",
+  "o": "ip netns add r\nip netns exec r sysctl -qw net.ipv4.ip_forward=1\nip netns add a\nip link add a0 netns a type veth peer name r-a netns r\nip -n a addr add 10.0.1.2/24 dev a0\nip -n r addr add 10.0.1.1/24 dev r-a\nip -n a link set a0 up\nip -n r link set r-a up\nip -n a route add default via 10.0.1.1\n... 16 commands in total. Then: ip netns exec a ping 10.0.2.2"
+ },
+ "30-1": {
+  "h": "38da6804658a",
+  "o": "TCP came back: \"hello, network\", although a silent client is connected\nUDP datagram: \"one\"\nUDP datagram: \"two\""
+ },
+ "23-2": {
+  "h": "f3d7513edaba",
+  "o": "6 segments became 4:\n  Seg { flow: 1, seq: 0, len: 3396, push: true }\n  Seg { flow: 1, seq: 3396, len: 1448, push: false }\n  Seg { flow: 2, seq: 0, len: 100, push: false }\n  Seg { flow: 1, seq: 9000, len: 1448, push: false }\n64 KB: 46 trips through the stack without TSO, 1 with it"
+ },
+ "31-1": {
+  "h": "9e37820d8258",
+  "o": "Ok(Some(\"Wikipedia in \\r\\nchunks\"))\ncut anywhere gives 'need more': true\nErr(\"bad size \\\"+4\\\"\")\nErr(\"chunk is longer than announced\")"
+ },
+ "31-2": {
+  "h": "6b875e4a0d10",
+  "o": "[]                                                                   None\n[(\"Content-Length\", \"5\")]                                            Len(5)\n[(\"Content-Length\", \"+5\")]                                           Reject(\"bad or contradicting length\")\n[(\"Content-Length\", \"5\"), (\"Content-Length\", \"6\")]                   Reject(\"bad or contradicting length\")\n[(\"Content-Length\", \"6\"), (\"Transfer-Encoding\", \"chunked\")]          Reject(\"both length and transfer-encoding\")\n[(\"Transfer-Encoding\", \"xchunked\")]                                  Reject(\"unknown transfer-encoding\")\n[(\"Content-Length \", \"5\")]                                           Reject(\"space before the colon\")"
+ },
+ "23-3": {
+  "h": "e4db6e2a6ccb",
+  "o": "verifier: Ok(())\nport 80: true\nport 81: false\ncut packet: false\nbad program: Err(\"(1) jumps backwards: might never end\")"
+ },
+ "31-0": {
+  "h": "16166d367703",
+  "o": "/hello.txt         \"HTTP/1.1 200 OK\\r\\nContent-Length: 7\\r\\n\\r\\nhéllo\\n\"\n/missing           \"HTTP/1.1 404 Not Found\\r\\nContent-Length: 9\\r\\n\\r\\nnot here\\n\"\n/../../etc/passwd  \"HTTP/1.1 400 Bad Request\\r\\nContent-Length: 9\\r\\n\\r\\nnice try\\n\""
+ },
+ "23-1": {
+  "h": "c779c2fa2579",
+  "o": " packets/s   IRQ per packet             NAPI\n     10000            3% cpu            3% cpu\n    200000           56% cpu           20% cpu\n   1000000          280% cpu           84% cpu\nqueues for ports 50000..50008: [3, 1, 0, 2, 0, 2, 0, 2]\none connection always gets the same queue: true"
+ },
+ "23-0": {
+  "h": "7563ad02e626",
+  "o": "data=27 len=10 [TCP]hello\ndata=23 len=14 [IP][TCP]hello\ndata=18 len=19 [ETH][IP][TCP]hello\nremove [ETH] remove [IP] remove [TCP] \nleft: \"hello\", payload moved: false"
+ },
+ "23-4": {
+  "h": "d52b6859a290",
+  "o": "20000 frame numbers through 8 slots without a lock: sum 200010000, in order: true\ntime per 64-byte packet at 100 Gb/s: 6.7 ns"
+ },
+ "32-3": {
+  "h": "f58d1afbd157",
+  "o": "attack, only the stream limit: (1, 100000, \"accepted everything\")\nattack, resets counted:        (1, 51, \"frame 101: GOAWAY, ENHANCE_YOUR_CALM\")\nnormal use, resets counted:    (1, 5000, \"accepted everything\")"
+ },
+ "32-2": {
+  "h": "64ac54699136",
+  "o": "round 1: sent [(1, 16384), (3, 300)], connection window 48851\nround 2: sent [(1, 16384)], connection window 32467\nround 3: sent [(1, 16384)], connection window 16083\nround 4: sent [(1, 16083)], connection window 0\nround 5: sent [], connection window 0\nonly stream 1 renewed:   []\nconnection renewed too:  [(1, 16384)]"
+ },
+ "32-1": {
+  "h": "b24c792b9585",
+  "o": "10 and 1337 with 5 bits: [0a, 1f, 9a, 0a]\nrequest 1: 20 bytes [82, 86, 84, 41, 0f, 77, 77, 77]\nrequest 2: 4 bytes [82, 86, 84, be]"
+ },
+ "32-0": {
+  "h": "c31a7f5d689b",
+  "o": "stream 1 type 0x00 \"hel\"\nstream 3 type 0x00 \"world\" END_STREAM\nstream 1 type 0x77 \"?\" unknown: ignore\nstream 1 type 0x00 \"lo\" END_STREAM\nErr(\"FRAME_SIZE_ERROR\")"
+ },
+ "31-3": {
+  "h": "61cb612a934e",
+  "o": "naive cache:  50 users at once caused more than one origin request: true\ncoalescing:   50 users at once caused 1 origin request"
+ },
+ "34-0": {
+  "h": "35cbaaf657f8",
+  "o": "Ok((\"www.nut.net.\", 25))\nOk((\"mail.nut.net.\", 32))\nloop: Err(\"pointer must point backwards\")\ncut:  Err(\"cut off\")"
+ },
+ "34-2": {
+  "h": "8c162f35bd6a",
+  "o": "  root refers to a.gtld for net\n  a.gtld refers to ns1.nut.net for nut.net\n  ns1.nut.net may not speak for bank.com: ignored\n1.2.3.4\n1.2.3.4 (cache, 200 s left)\n  root refers to a.gtld for net\n  a.gtld refers to ns1.nut.net for nut.net\n  ns1.nut.net may not speak for bank.com: ignored\n1.2.3.4"
+ },
+ "33-2": {
+  "h": "78536c924b7b",
+  "o": "  50 ms packet 1 acknowledged after 50 ms\n  51 ms packet 4 acknowledged after 50 ms\n  52 ms packet 5 acknowledged after 51 ms\n  52 ms packet 2 declared lost: 3 newer ones confirmed up to 5, limit is 3\n 103 ms packet 6 acknowledged after 50 ms\n 140 ms packet 3 acknowledged after 140 ms\nbug found: at 103 ms packet 6 was confirmed, and 6 - 3 = 3, so packet 3 should have been declared lost"
+ },
+ "33-3": {
+  "h": "a5dac93b4cba",
+  "o": "26 bytes: [01, 0e, 00, 00, d1, d7, c1, 50, 07]\n  :method = GET\n  :scheme = https\n  :path = /\nframe type 0x21, 6 bytes: unknown, ignore\nframe type 0x0, 0 bytes of DATA"
+ },
+ "33-1": {
+  "h": "6af3fe50523e",
+  "o": "[25]                                               Some((37, 1))\n[7b, bd]                                           Some((15293, 2))\n[9d, 7f, 3e, 7d]                                   Some((494878333, 4))\n[c2, 19, 7c, 5e, ff, 14, e8, 8c]                   Some((151288809941952652, 8))\n[40, 25]                                           Some((37, 2))\n[9d, 7f]                                           None\nRFC example: 0xa82f9b32\none byte, wraps upwards:   257\none byte, a late packet:   254"
+ },
+ "33-0": {
+  "h": "4e1e784caf60",
+  "o": "nonce for packet 2: fa044b2f42a3fd3b46fb255e\non the wire: first byte c0, packet number 7b9aec34\nunmasked:    first byte c3, packet number 00000002, length of the number: 4"
+ },
+ "34-3": {
+  "h": "a5b071b3c0ce",
+  "o": "www.nut.net A        AA answer 1.2.3.4\nwww.nut.net AAAA     AA NODATA + SOA\nftp.nut.net A        AA CNAME www.nut.net, then AA answer 1.2.3.4\nb.nut.net A          AA NODATA + SOA\nx.lab.nut.net A      referral to ns.lab.nut.net (no AA)\nfoo.nut.net A        AA NXDOMAIN + SOA\nbank.com A           REFUSED"
+ },
+ "34-1": {
+  "h": "7bd5ab2b747e",
+  "o": "attempt 1: no answer in 200 ms\nattempt 2: wrong id, ignored [6, 6, 6, 6]\nattempt 2: nut.net = [1, 2, 3, 4], TC flag 0"
+ },
+ "36-1": {
+  "h": "4f22342e0af3",
+  "o": "info_hash=%12A%FF~%20\nconnect: [00, 00, 04, 17, 27, 10, 19, 80, 00, 00, 00, 00, 00, 00, 00, 07]\nOk([\"192.168.1.5:6881\", \"10.0.0.9:51413\"])\nErr(\"length is not a multiple of 6\")\nwait before each retry: [15, 30, 60, 120, 240] s\nlargest announce answer for one 98-byte request with 50 peers: 320 bytes"
+ },
+ "35-3": {
+  "h": "ca489b1ead5c",
+  "o": "split into lines gives 5 pieces, two of them wrong\nuntagged \"* 1 FETCH (UID 100 BODY[TEXT] {16}\\r\\nSubject: a) OK\\r\\n)\\r\\n\"\nuntagged \"* 24 EXISTS\\r\\n\"\nFINAL    \"a1 OK done\\r\\n\"\nincomplete literal: None"
+ },
+ "35-0": {
+  "h": "5ac609868eba",
+  "o": "Ok(Some((250, [\"mail.nut.net\", \"PIPELINING\", \"SIZE 10000000\"])))\nOk(None)\nOk(Some(\"give up\"))\n\"Hello\\r\\n..\\r\\n...two\\r\\nend\\r\\n.\\r\\n\""
+ },
+ "36-0": {
+  "h": "fe0801ccc672",
+  "o": "announce = text  raw: 3:url\ninfo = dict with 3 keys  raw: d6:lengthi12e4:name3:nut7:privatei1ee\ni042e          Err(\"number not in its only form\")\ni-0e           Err(\"number not in its only form\")\nd1:b0:1:a0:e   Err(\"keys not sorted\")\n9:short        Err(\"cut off\")\nl              Err(\"cut off\")"
+ },
+ "36-2": {
+  "h": "ca60d4de8baf",
+  "o": "Ok(\"interested\")\nOk(\"bitfield 10110000\")\nOk(\"request piece 1 offset 16384 length 16384\")\nOk(\"keepalive\")\nOk(\"have 3\")\nSome(Err(\"4294967295 bytes: refuse\"))\n  1 open requests at 50 ms: at most 0.3 MB/s\n 10 open requests at 50 ms: at most 3.3 MB/s\n100 open requests at 50 ms: at most 32.8 MB/s"
+ },
+ "35-1": {
+  "h": "fc7449ce0e87",
+  "o": "RCPT TO:<bob@nut.net>    503 wrong order\nEHLO me                  250 ok\nMAIL FROM:<a@x.org>      250 ok\nRCPT TO:<eve@bank.com>   550 relaying denied\nDATA                     503 wrong order\nRCPT TO:<bob@nut.net>    250 ok\nDATA                     354 end with <CRLF>.<CRLF>\nsmuggling try: None\nreal end:      Some(\"250 saved\"), messages saved: 1"
+ },
+ "35-2": {
+  "h": "dfd11c0f92a8",
+  "o": "M    TQ==\nMa   TWE=\nMan  TWFu\nCaf=C3=A9 =3D 100% nut\n\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx=\\r\\nxxxxx\"\n30 times é: base64 80 letters, quoted-printable 186"
+ },
+ "36-4": {
+  "h": "acb0221ea74b",
+  "o": "rule               Mb/s  stall s  changes\nalways 5           5.00    108.9        0\nalways 0.7         0.70      0.0        0\nthroughput         2.08      0.0        9\nbuffer             3.18      0.0       11"
+ },
+ "36-3": {
+  "h": "7ecd34238eb6",
+  "o": "piece 1 from peer 1: WRONG HASH, strike 1\npiece 1 from peer 1: WRONG HASH, strike 2\npeer 1 banned\npiece 1: nobody trustworthy has it, set it aside\npiece 2 from peer 0: ok\npiece 3 from peer 0: ok\npiece 0 from peer 0: ok\nby XOR distance to 1011: [\"1011\", \"1010\", \"1100\", \"0001\", \"0110\"]"
+ },
+ "37-1": {
+  "h": "e7f4531ed941",
+  "o": "new fields and GREASE: Ok(\"nut:80\")\ncritical field:        Err(\"unknown critical field 0x81\")\nboth can do: [\"zstd\", \"resume\"]"
+ },
+ "38-0": {
+  "h": "5d003059e558",
+  "o": "seed 1: [(62, 1), (86, 2), (91, 3), (93, 4), (104, 5), (120, 7), (128, 6), (143, 8)]\nseed 2: [(71, 2), (82, 3), (91, 4), (125, 7), (126, 6), (144, 8)]\nrepeatable: true\nof 1000 seeds, 559 delivered in order. Finished without waiting a single real second."
+ },
+ "38-2": {
+  "h": "fa5d967ca96d",
+  "o": " loss     GBN (sent, rounds)      SR (sent, rounds)\n   0%             (1000, 50)             (1000, 50)\n   1%             (1173, 59)             (1030, 65)\n   5%             (1823, 92)             (1110, 85)\n  20%            (4940, 248)            (1507, 148)"
+ },
+ "38-1": {
+  "h": "c315062761b8",
+  "o": "no numbers:   ([\"a\", \"b\", \"b\", \"c\", \"d\", \"e\", \"f\"], 10)\nwith one bit: ([\"a\", \"b\", \"c\", \"d\", \"e\", \"f\"], 10)\n    1 Mb/s line: 138 kb/s used, 13.793%\n 1000 Mb/s line: 160 kb/s used, 0.016%"
+ },
+ "37-3": {
+  "h": "3168190916f2",
+  "o": "the spec does not say: Data in state Idle\nthe spec does not say: Timeout in state Idle\nthe spec does not say: Hello in state Ready\nthe spec does not say: Ack in state Ready\nthe spec does not say: Hello in state WaitAck\nthe spec does not say: Timeout in state WaitAck\n6 gaps. Every one is a future incompatibility. (Closed is final: Closed)"
+ },
+ "37-0": {
+  "h": "bd927022c6cb",
+  "o": "\"*2\\r\\n$3\\r\\nGET\\r\\n$4\\r\\na\\r\\nb\\r\\n\"      Msg([\"GET\", \"a\\r\\nb\"], 23)\n\"PING\\r\\n\"                                 Msg([\"PING\"], 6)\n\"*1\\r\\n$4\\r\\nPI\"                           More\n\"*1\\r\\n$9999999999\\r\\n\"                    Bad(\"part too large\")\n\"*1\\r\\n$2\\r\\nPING\\r\\n\"                     Bad(\"length is wrong\")\nevery cut gives More: true"
+ },
+ "37-2": {
+  "h": "34a6c6b9efdc",
+  "o": "200 random commands, answers differ: true\nsmallest case: [\"DEL k2\", \"GET k2\"]"
+ },
+ "40-0": {
+  "h": "0267428fad44",
+  "o": "aimd   full round 41460, idle round 41460, three losses in one round 20730, next round 10365, undo 20730\nfixed  full round 30000, idle round 30000, three losses in one round 30000, next round 30000, undo 30000"
+ },
+ "40-2": {
+  "h": "5df127c41fe7",
+  "o": "Wmax 1000: K = 9.1 s\nwindow at t = 0, 2, ... 18 s: 700 858 947 988 999 1000 1010 1047 1132 1283\nfast and long: 10 Gb/s, 100 ms   back to full: Reno 4250.0 s, CUBIC 39.9 s. After 1 s: cubic 61367.5, Reno estimate 59505.3\nhome: 10 Mb/s, 20 ms             back to full: Reno    0.2 s, CUBIC  2.3 s. After 1 s: cubic 16.0, Reno estimate 38.4"
+ },
+ "39-3": {
+  "h": "88ec90cd2414",
+  "o": "measured 100 ms: srtt 100.0, var 50.0, rto   300 ms\nmeasured 100 ms: srtt 100.0, var 37.5, rto   250 ms\nmeasured 110 ms: srtt 101.2, var 30.6, rto   224 ms\nmeasured 300 ms: srtt 126.1, var 72.7, rto   417 ms\nmeasured 100 ms: srtt 122.8, var 61.0, rto   367 ms\nmeasured 100 ms: srtt 120.0, var 51.5, rto   326 ms\ntimer expired, now 652 ms. timer expired, now 1303 ms. timer expired, now 2607 ms. \nthird duplicate of ack 2: send 2 again at once"
+ },
+ "39-0": {
+  "h": "b9204084fb93",
+  "o": "checksum 0xc3c0, check gives 0\nsame packet at a wrong address gives 65534\nport 49152 -> 80, SYN true, options [2, 4, 5, 180] = MSS 1460\nplain <: false, before(): true"
+ },
+ "39-2": {
+  "h": "74959b227e02",
+  "o": "0 \"hel\"      ack=3  window=13 sack=[]\n6 \"wor\"      ack=3  window=13 sack=[(6, 9)]\n11 \"s!\"      ack=3  window=13 sack=[(6, 9), (11, 13)]\n2 \"llo\"      ack=5  window=11 sack=[(6, 9), (11, 13)]\n3 \"lo\"       ack=5  window=11 sack=[(6, 9), (11, 13)]\n5 \" world\"   ack=13 window=3  sack=[]\napp reads \"hello worlds!\", window is 16 again, sack []"
+ },
+ "40-1": {
+  "h": "a71d2a24154a",
+  "o": "one connection: [10, 20, 40, 80, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 25, 1, 2, 4, 8, 12]\nround   0: A   90  B   10\nround  60: A   36  B   26\nround 120: A   40  B   38\nround 180: A   47  B   47\nround 240: A   29  B   29\nround 300: A   37  B   37"
+ },
+ "39-4": {
+  "h": "179d1657badb",
+  "o": "A seq=0 ack=0 len=0      A seq=0 ack=0 len=0      same\nB seq=0 ack=1 len=0      B seq=0 ack=1 len=0      same\nA seq=1 ack=1 len=0      A seq=1 ack=1 len=0      same\nA seq=1 ack=1 len=50     A seq=1 ack=1 len=50     same\nB seq=1 ack=51 len=0     B seq=1 ack=50 len=0     DIFFERENT\nnever confirmed something unsent: true"
+ },
+ "39-1": {
+  "h": "931c646d057f",
+  "o": "SYN      seq=100   len=0   -> send SYN+ACK seq=9000 ack=101          SynReceived\nACK      seq=101   len=0   -> nothing to send                        Established\nACK      seq=101   len=78  -> send ACK seq=9001 ack=179              Established\nACK      seq=5000  len=10  -> outside the window: send ACK seq=9001 ack=179 Established\nACK+FIN  seq=179   len=0   -> send ACK seq=9001 ack=180              CloseWait\napp closes                -> send FIN seq=9001                      LastAck\nACK      seq=180   len=0   -> nothing to send                        Closed"
+ },
+ "40-3": {
+  "h": "386305ebd4d9",
+  "o": "the line holds 400 packets\nround  0: gain 2.00, sends  4.00, estimate  2.00, queue    0, round trip 40 ms\nround  1: gain 2.00, sends  8.00, estimate  4.00, queue    0, round trip 40 ms\nround  2: gain 2.00, sends 16.00, estimate  8.00, queue  240, round trip 64 ms\nround  3: gain 2.00, sends 20.00, estimate 10.00, queue  640, round trip 104 ms\nround  4: gain 0.35, sends  3.50, estimate 10.00, queue  380, round trip 78 ms\nround  5: gain 0.35, sends  3.50, estimate 10.00, queue  120, round trip 52 ms\nround  6: gain 0.35, sends  3.50, estimate 10.00, queue    0, round trip 40 ms\nround  7: gain 1.25, sends 12.50, estimate 10.00, queue  100, round trip 50 ms\nround  8: gain 0.75, sends  7.50, estimate 10.00, queue    0, round trip 40 ms\nround  9: gain 1.00, sends 10.00, estimate 10.00, queue    0, round trip 40 ms\nmodel: 10.0 packets/ms x 40 ms = 400"
+ },
+ "40-4": {
+  "h": "4e4b65d35574",
+  "o": "index: equal 1.00, one takes all 0.33\nreno against reno              shares  45.0 / 45.0  jain 1.00\nreno, one with 4x round trip   shares  71.8 / 18.0  jain 0.74\n'my fast one' against reno     shares 108.6 /  5.8  jain 0.55"
+ },
+ "42-2": {
+  "h": "0da62876964d",
+  "o": "--- filtering off\n40001 40001 40002\nanswer:   Ok((\"192.168.1.5\", 5000))\nstranger: Ok((\"192.168.1.5\", 5000))\nlate:     Err(\"no mapping: drop\")\n--- filtering by address\n40001 40001 40002\nanswer:   Ok((\"192.168.1.5\", 5000))\nstranger: Err(\"stranger: filtered\")\nlate:     Err(\"no mapping: drop\")"
+ },
+ "42-3": {
+  "h": "25cf364ac57e",
+  "o": "OFFER xid 5: not for us -> Selecting\nOFFER xid 77: broadcast REQUEST -> Requesting\nACK xid 77: use the address -> Bound\nt=1800: REQUEST to my server -> Renewing\nt=1800: ACK: use the address -> Bound\nt=2700: REQUEST to my server -> Renewing\nt=3375: REQUEST to everybody -> Rebinding\nt=3600: address no longer valid, DISCOVER -> Selecting"
+ },
+ "42-1": {
+  "h": "7b4d761988f9",
+  "o": "[10, 1, 2, 3]: to D after 32 steps, ttl 63\n[10, 1, 2, 4]: to C after 29 steps, ttl 63\n[10, 1, 9, 9]: to B after 20 steps, ttl 63\n[10, 7, 0, 1]: to A after 13 steps, ttl 63\n[8, 8, 8, 8]: ICMP no route\nICMP time exceeded\nICMP fragmentation needed, MTU 1500\ndrop: martian source"
+ },
+ "42-0": {
+  "h": "6efb15b36318",
+  "o": "tunA -> tunB: [10, 1, 0, 2] to [10, 2, 0, 2]\ntunB -> tunA: [10, 2, 0, 2] to [10, 1, 0, 2]\nhost received 20 bytes\nhost received 20 bytes"
+ },
+ "41-0": {
+  "h": "b6e2795ea2f9",
+  "o": "checksum 0x66d3, ttl 64, payload Ok(\"nut\") (padding removed)\nafter incremental update: Ok(63)\nSome(\"lengths contradict each other\")\nSome(\"shorter than 20 bytes\")"
+ },
+ "43-1": {
+  "h": "b5254329fa4c",
+  "o": "withdrawn [\"9.0.0.0/8\"], origin 0, AS path [65001, 65002], next hop [10, 0, 0, 1], unknown 99 (pass on), new [\"10.1.0.0/16\", \"192.168.7.0/24\"]\nErr(\"prefix longer than 32 bits\")"
+ },
+ "43-2": {
+  "h": "63ea1b3ce996",
+  "o": "  0s start       open TCP                                                Connect\n  1s tcp failed  wait, listen, try later                                 Active\n  5s tcp ok      send OPEN                                               OpenSent\n  6s open        send KEEPALIVE every 10 s                               OpenConfirm\n  6s keepalive   send my routes                                          Established\n  7s update      500 routes                                              Established\n 17s keepalive   alive                                                   Established\n 40s tick        ok                                                      Established\n 47s tick        hold timer expired: NOTIFICATION, delete 500 routes     Idle\n 50s start       open TCP                                                Connect\n 51s update      update not allowed in Connect: NOTIFICATION             Idle"
+ },
+ "43-0": {
+  "h": "9c5d395bfa2f",
+  "o": "distance vector: 48 rounds, B and C to A: [(6, 5), (6, 7), (8, 7), (8, 9)] ... (51, 50)\nwith poison:     4 rounds, [(60, 5), (60, 50), (51, 50)]\nlink state:      1 calculation, from A: [0, 51, 50]"
+ },
+ "41-3": {
+  "h": "e7d2c13b8b0a",
+  "o": "[(0, true, 1480), (185, true, 1480), (370, false, 20)]\narrived in reverse order, complete and equal: true\nErr(\"overlap: discard everything\")\nErr(\"longer than any IP packet (ping of death)\")"
+ },
+ "41-2": {
+  "h": "bf907b24ccce",
+  "o": "Some((1, \"router on the way\"))\nSome((3, \"target reached\"))\nSome((2, \"forbidden by a firewall\"))\nNone\ncut message: None"
+ },
+ "41-1": {
+  "h": "377c51c28225",
+  "o": "seq=1 time=11.2 ms\nseq=2 time=12.1 ms\nnot ours: ignore\nseq=2 DUPLICATE\nseq=4 time=19.8 ms\n4 sent, 3 received, 25% loss, min/avg/max/mdev = 11.2/14.4/19.8/3.9 ms"
+ },
+ "43-3": {
+  "h": "fcc892d33e55",
+  "o": "best via customer  path [20, 30, 40, 99], tell: customer true, peer true, provider true\nbest via peer      path [50, 99], tell: customer true, peer false, provider false\nbest via provider  path [10, 99], tell: customer true, peer false, provider false\norigin 99: valid\norigin 66: INVALID: reject"
+ },
+ "44-1": {
+  "h": "e56aa4dcab4b",
+  "o": "A -> B port 80  controller: flood\nB -> A port 80  controller installs: to A -> port 1\nA -> B port 80  controller installs: to B -> port 2\nA -> B port 80  switch alone: port 2\nB -> A port 80  switch alone: port 1\nA -> B port 22  switch alone: drop\ncontroller asked 3 times, hits per rule [1, 1, 1]"
+ },
+ "44-2": {
+  "h": "7880edcc6c9e",
+  "o": "[06, 08, 2b, 06, 01, 02, 01, 01, 03, 00]\n[2b, 06, 01, 04, 01, bf, 08] -> [1, 3, 6, 1, 4, 1, 8072]\nnext: [2, 1, 1] = lo\nnext: [2, 1, 2] = eth0\nnext: [2, 1, 10] = wlan0\nleft the table at [2, 2, 1]\n32-bit byte counter at 1 Gb/s wraps after 34 s; difference over the wrap: 796"
+ },
+ "44-3": {
+  "h": "2c27c687a01b",
+  "o": "Err(\"vlan = 5000 is not in 1..=4094\"), running {\"mtu\": 1500, \"vlan\": 10}\nOk(()), running {\"mtu\": 9000, \"vlan\": 20}\n119 s: {\"mtu\": 9000, \"vlan\": 20}  120 s, not confirmed: {\"mtu\": 1500, \"vlan\": 10}\n\"\\n#17\\n<rpc>]]>]]></rpc>\\n##\\n\""
+ },
+ "45-1": {
+  "h": "785ef74efc77",
+  "o": "keep p1, ARP: who has .2?\nkeep p2, already asked\nlearn .2 = mac 22, send waiting [\"p1\", \"p2\"]\nsend p3 to mac 22\nlearn .3 = mac 33, send waiting [], reply\nnot for me: do not learn\nkeep p4, ARP: who has .2?\nkeep p5, ARP: who has .2?"
+ },
+ "45-2": {
+  "h": "79526eef1815",
+  "o": "t=0   port 0         A -> *: flood to [\"1\", \"3(tag 10)\"]\nt=1   port 1         B -> A: to 0\nt=2   port 0         A -> B: to 1\nt=3   port 2         C -> A: flood to [\"3(tag 20)\"]\nt=4   port 3 tag 20  D -> C: to 2\nt=5   port 1         A -> B: same port: nothing to do\nt=6   port 3 tag 10  E -> A: to 1\nt=400 port 3 tag 10  E -> A: flood to [\"0\", \"1\"]\nt=401 port 0 tag 20  X -> C: drop: tag does not fit the port"
+ },
+ "45-0": {
+  "h": "4a8675d8b4f5",
+  "o": "ff:ff:ff:ff:ff:ff (broadcast) from 02:00:00:00:00:01 (self-assigned): ARP, for us: true\n33:33:00:00:00:01 (multicast) from 02:00:00:00:00:01 (self-assigned): IPv6, for us: true\n02:00:00:00:00:01 (self-assigned) from 3c:22:fb:01:02:03 (from a manufacturer): IPv4, for us: true\n01:80:c2:00:00:00 (multicast) from 3c:22:fb:01:02:03 (from a manufacturer): 802.3 with 38 bytes, for us: true"
+ },
+ "44-0": {
+  "h": "375f2482f808",
+  "o": "version 1 is used\nHELLO             xid=1 -> None\nFEATURES_REQUEST  xid=7 -> Some((\"FEATURES_REPLY\", 7, 8))\nECHO_REQUEST      xid=8 -> Some((\"ECHO_REPLY\", 8, 6))\nErr(\"length smaller than the header\")"
+ },
+ "46-1": {
+  "h": "a8780df2fa38",
+  "o": "key:      001009746c733133206b657900\niv:       000c08746c73313320697600\nfinished: 00200e746c7331332066696e697368656400\nderived:  00200d746c733133206465726976656420e3b0c4... with the hash of nothing\ntranscript of a small message: 01000002aabb (type 1, length 2, data)"
+ },
+ "46-0": {
+  "h": "535c9c767fe6",
+  "o": "quarter round: ea2a92f4 cb1cf8ce 4581472e 5881c4bb   (RFC 8439, 2.1.1)\nblock: 10f1e7e4d13b5915500fdd1fa32071c4...   (RFC 8439, 2.3.2)"
+ },
+ "46-2": {
+  "h": "19b5396de764",
+  "o": "normal:             Ok(Connected)\nwith retry:         Ok(Connected)\nresumed:            Ok(Connected)\nproof left out:     Err(\"alert unexpected_message: Fin in WaitCv\")\nretry twice:        Err(\"alert unexpected_message: HRR in WaitSh\")\nsequences of 5 that lead to a connection: {[\"SH\", \"EE\", \"Cert\", \"CV\", \"Fin\"]}"
+ },
+ "46-3": {
+  "h": "ccfb8e1c3fed",
+  "o": "careful: 5 of 5 passed []\nsloppy: 2 of 5 passed [(\"signature changed\", Err(\"handshake_failure\")), (\"record of 20 KB\", Ok(())), (\"extension twice\", Ok(()))]"
+ },
+ "45-3": {
+  "h": "a19f9d83ff36",
+  "o": "cbf43926 cbf43926\nsame for all lengths: true\nsingle bit errors not noticed: 0\nframe with its FCS always gives 2144df1c"
+ },
+ "47-3": {
+  "h": "1d4ed2784611",
+  "o": "after message 1 equal: true\nafter message 2 equal: true, sending keys ba604a2c / 9d6dee41\na server with a wrong private key gets the same: false\ntimestamp 100: accept; timestamp 101: accept; timestamp 101: replay, drop; timestamp 99: replay, drop;"
+ },
+ "47-4": {
+  "h": "06662c9c0ecd",
+  "o": "t=1   home:51820 counter 1    deliver\nt=1   home:51820 counter 1    seen or too old: drop\nt=2   evil:1     counter 9999 forged: drop, window unchanged\nt=3   home:51820 counter 3    deliver\nt=3   home:51820 counter 2    deliver\nt=60  cafe:4000  counter 4    deliver, peer moved to a new address\nt=61  cafe:4000  counter 5    decrypted, but inner source not allowed: drop\nt=130 cafe:4000  counter 6    deliver, start a new handshake\nt=181 cafe:4000  counter 7    key too old: drop"
+ },
+ "48-1": {
+  "h": "1aef69646406",
+  "o": "A: start\nB: start\nB: done at 10\nA: woken at 30\nA: done at 50\n5 polls in total, no busy waiting"
+ },
+ "48-2": {
+  "h": "2c609f4cce48",
+  "o": "id 4: result  0, buffer returned None\nid 3: result -2, buffer returned Some(\"\")\nid 2: result  6, buffer returned Some(\"io_uri\")\nid 1: result  5, buffer returned Some(\"hello\")\n4 operations, 1 system call"
+ },
+ "47-2": {
+  "h": "f79d591117c7",
+  "o": "first wins   \"GET /index\" rules [] alarms [\"different data at the same position 5\"]\nnewest wins  \"GET /admin\" rules [\"/admin\"] alarms [\"different data at the same position 5\"]\n\"\" []\n\"\" []\n\"GET /../etc/PASSWD\" [\"/etc/passwd\"]"
+ },
+ "47-0": {
+  "h": "cc94d470a733",
+  "o": "Some(\"10.0.0.5:51000 > 1.2.3.4:443 tcp SA 0 bytes\")\nSome(\"10.0.0.5:49152 > 1.2.3.4:53 udp 4 bytes\")\nSome(\"10.0.0.5 > 1.2.3.4 esp spi 0x1234 seq 9\")\ncut at every position, no crash: true"
+ },
+ "48-0": {
+  "h": "6b81498ab4cd",
+  "o": "one server thread, 50 clients served, first \"CLIENT 0\", last \"CLIENT 49\""
+ },
+ "47-1": {
+  "h": "cc3b6c6333ea",
+  "o": "t=0    222 -> 5   S  DROP S  no connection\nt=1      5 -> 200 S  accept, New\nt=1    222 -> 5   SA DROP SA no connection\nt=1    200 -> 5   A  DROP A  not possible in New\nt=2    200 -> 5   SA accept, SynAck\nt=2      5 -> 200 A  accept, Est\nt=3000 200 -> 5   A  accept, Est\nt=3001   5 -> 200 FA accept, Closing\nt=3200 200 -> 5   A  DROP A  no connection\nafter 10000 SYNs: 100 entries, the real connection still works: accept, Est"
+ },
+ "48-4": {
+  "h": "d6154b74859a",
+  "o": "now 50000 requests/s on one core\nparse      5% of the time: 3 times faster gives 1.03x, infinitely fast 1.05x\nhandler   10% of the time: 3 times faster gives 1.07x, infinitely fast 1.11x\nwrite     60% of the time: 3 times faster gives 1.67x, infinitely fast 2.50x\nother     25% of the time: 3 times faster gives 1.20x, infinitely fast 1.33x\nbefore 50.1, after 50.3: +0.4%, but 'after' wins only 28 of 49 comparisons: probably noise"
+ },
+ "48-3": {
+  "h": "337b3fe5520c",
+  "o": "echo:    Tx, now [10, 0, 0, 1] -> [1, 2, 3, 4]\nblocked: Drop\nother:   Pass\ncut:     Pass\ncounters: {\"drop\": 1, \"pass\": 2, \"tx\": 1}"
+ }
+}
