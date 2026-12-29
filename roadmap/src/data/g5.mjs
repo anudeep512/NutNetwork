@@ -396,7 +396,7 @@ export const phases = [
       ['BLOG', 'What is io_uring? (matklad)', 'https://matklad.github.io/2024/09/23/what-is-io-uring.html', 'short mental model'],
       ['BLOG', 'An introduction to io_uring (Oracle Linux blog)', 'https://blogs.oracle.com/linux/post/an-introduction-to-the-io-uring-asynchronous-io-framework', 'the three syscalls with examples'],
       ['REPO', 'aya', 'https://github.com/aya-rs/aya', 'eBPF in pure Rust'],
-      ['DOCS', 'Aya book', 'https://github.com/aya-rs/book', 'XDP tutorial chapters'],
+      ['DOCS', 'Aya book', 'https://github.com/aya-rs/book', 'XDP tutorial chapters (chapter names not checked here)'],
       ['TOOL', 'oha load generator', 'https://github.com/hatoo/oha', 'the load tool used to judge every build'],
     ],
     sub: [
