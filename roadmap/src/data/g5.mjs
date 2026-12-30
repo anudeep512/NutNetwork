@@ -232,7 +232,7 @@ export const phases = [
       ['REPO', 'jonhoo/rust-tcp', 'https://github.com/jonhoo/rust-tcp', 'code from the live-coded TCP-over-TUN streams'],
       ['HN', 'Implementing TCP in Rust (HN)', 'https://news.ycombinator.com/item?id=38211266', 'discussion with pointers to the Gjengset videos'],
       ['REDDIT', 'Implementing TCP in Rust — part 3 video', 'https://www.reddit.com/r/rust/comments/bnjocc/implementing_tcp_in_rust_part_3_video/', 'retransmission and timers episode'],
-      ['REPO', 'Ghvstcode/Rust-Tcp book', 'https://github.com/Ghvstcode/Rust-Tcp', 'chapter-sized walk-through of the same build'],
+      ['REPO', 'Ghvstcode/Rust-Tcp book', 'https://github.com/Ghvstcode/Rust-Tcp', 'a walk-through of the same build in chapters; chapter names not checked here'],
       ['BLOG', 'Implementing TCP in Rust, part 2', 'https://arunvijayshankar.github.io/archive/implementing-tcp-in-rust-part2/', 'notes on parsing and the handshake'],
       ['TOOL', 'packetdrill', 'https://github.com/google/packetdrill', 'scripted TCP correctness tests'],
       ['PAPER', 'packetdrill: scriptable network stack testing (ATC 13)', 'https://www.usenix.org/conference/atc13/technical-sessions/presentation/cardwell', 'how Google tests Linux TCP'],
@@ -271,7 +271,7 @@ export const phases = [
     ],
     code: [
       [SM + 'src/socket/tcp/congestion.rs', 'Controller trait, AnyController — how smoltcp plugs CC into the socket'],
-      [SM + 'src/socket/tcp/congestion/reno.rs', 'Reno::on_ack(), on_duplicate_ack(), on_retransmit() — small enough to read in one sitting'],
+      [SM + 'src/socket/tcp/congestion/reno.rs', 'Reno::on_ack(), on_dup_ack(), on_loss(), on_rto() (names as in 0.14) — small enough to read in one sitting'],
       [SM + 'src/socket/tcp/congestion/cubic.rs', 'Cubic::on_ack() — note per-ACK growth without byte counting (issue 1275)'],
       [QN + 'congestion/new_reno.rs', 'NewReno::on_ack(), on_congestion_event() — RFC 9002 flavour with recovery_start_time'],
       [QN + 'congestion/bbr/mod.rs', 'Bbr: mode, pacing_gain, max_bandwidth, ProbeRTT exit — ported from Chromium quiche'],
@@ -396,7 +396,7 @@ export const phases = [
       ['BLOG', 'What is io_uring? (matklad)', 'https://matklad.github.io/2024/09/23/what-is-io-uring.html', 'short mental model'],
       ['BLOG', 'An introduction to io_uring (Oracle Linux blog)', 'https://blogs.oracle.com/linux/post/an-introduction-to-the-io-uring-asynchronous-io-framework', 'the three syscalls with examples'],
       ['REPO', 'aya', 'https://github.com/aya-rs/aya', 'eBPF in pure Rust'],
-      ['DOCS', 'Aya book', 'https://github.com/aya-rs/book', 'XDP tutorial chapters'],
+      ['DOCS', 'Aya book', 'https://github.com/aya-rs/book', 'XDP tutorial chapters (chapter names not checked here)'],
       ['TOOL', 'oha load generator', 'https://github.com/hatoo/oha', 'the load tool used to judge every build'],
     ],
     sub: [

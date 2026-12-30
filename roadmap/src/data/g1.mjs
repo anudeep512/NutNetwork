@@ -435,7 +435,7 @@ export const phases = [
     ],
     further: [
       ["COURSE", "Kurose & Ross Wireshark Labs", "https://gaia.cs.umass.edu/kurose_ross/wireshark.php", "all labs and trace files"],
-      ["BOOK", "Let's learn tcpdump! (zine)", "https://wizardzines.com/zines/tcpdump/", "filters and flags quickly"],
+      ["BOOK", "Let's learn tcpdump! (zine)", "https://wizardzines.com/zines/tcpdump/", "a short illustrated guide to filters and flags; its page list is not checked here"],
       ["BLOG", "tcpdump is amazing (Julia Evans)", "https://jvns.ca/blog/2016/03/16/tcpdump-is-amazing/", "practical capture workflows"],
       ["TOOL", "Networking tools poster", "https://wizardzines.com/networking-tools-poster.pdf", "what each CLI tool is for"],
       ["VIDEO", "Implementing TCP in Rust, part 1 (Jon Gjengset)", "https://www.youtube.com/watch?v=bzja9fQWzdA", "TUN setup and packet parsing live"],

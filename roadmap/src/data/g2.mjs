@@ -73,7 +73,7 @@ export const phases = [
       'In RFC 9002 and quiche\'s recovery code, when is a packet declared lost without any timer firing?',
     ],
     further: [
-      ['BOOK', 'HTTP/3 Explained', 'https://http3-explained.haxx.se/en?ref=dtm.uk', 'Free book by curl\'s author; why QUIC, what changed'],
+      ['BOOK', 'HTTP/3 Explained', 'https://http3-explained.haxx.se/en?ref=dtm.uk', 'Free short book by curl\'s author. Chapter names not checked here; look for the ones on why QUIC exists and what changed'],
       ['BLOG', 'Head-of-Line Blocking in QUIC and HTTP/3: The Details', 'https://calendar.perfplanet.com/2020/head-of-line-blocking-in-quic-and-http-3-the-details/', 'Robin Marx: precisely what HOL removal does and does not buy'],
       ['BLOG', 'HTTP/3 and QUIC — prioritization and head-of-line blocking', 'https://blog.apnic.net/2022/11/30/http-3-and-quic-prioritization-and-head-of-line-blocking/', 'Prioritisation interplay with stream scheduling'],
       ['POST', 'HTTP/3 From A To Z: Core Concepts', 'https://smashingmagazine.com/2021/08/http3-core-concepts-part1/', 'Long, accurate overview to read before the RFCs'],
@@ -323,7 +323,7 @@ export const phases = [
       ['DOCS', 'quinn::crypto::Keys', 'https://docs.rs/quinn/latest/quinn/crypto/struct.Keys.html', 'Header vs packet key pairs'],
       ['ISSUE', 'quinn #2320: CONNECTION_CLOSE in Initial lost during handshake', 'https://github.com/quinn-rs/quinn/issues/2320', 'Edge case in handshake-phase loss'],
       ['ISSUE', 'quinn PR #2683: Initial key derivation cost', 'https://github.com/quinn-rs/quinn/pull/2683', 'Why deriving Initial keys per stray packet matters'],
-      ['BOOK', 'QUIC and HTTP/3 from scratch in Rust (sample)', 'https://leanpub.com/quicandhttp3fromscratchinrust/sample.pdf', 'Book-length version of the brutal exercise'],
+      ['BOOK', 'QUIC and HTTP/3 from scratch in Rust (sample)', 'https://leanpub.com/quicandhttp3fromscratchinrust/sample.pdf', 'Free sample of a paid book, as an alternative to the brutal exercise. Its chapter list is not checked here'],
       ['POST', 'quinn-proto protocol layer (DeepWiki)', 'https://deepwiki.com/quinn-rs/quinn/2-protocol-layer-(quinn-proto)', 'Map of quinn-proto modules'],
       ['DOCS', 'OpenSSL QUIC debugging notes', 'https://cgit.freebsd.org/src/plain/crypto/openssl/doc/designs/quic-design/debugging.md', 'Keylog, qlog and Wireshark Decode As'],
       ['SOURCE', 'Go x/net QUIC interop README', 'https://go.googlesource.com/net/+show/master/internal/quic/cmd/interop/README.md', 'How another stack wires into the runner'],

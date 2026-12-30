@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
+import { parseLessons, outputs, hashCode } from './lessons.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, '..');
@@ -48,6 +49,20 @@ for (const d of docs) need(nums.has(d[2]), `doc ${d[0]} points at unknown phase 
 const docKeys = new Set(docs.map(d => d[0]));
 for (const p of phases) for (const [k] of p.read) need(docKeys.has(k), `phase ${p.num}: read key ${k} is not a doc`);
 for (const c of projects) need(c.id && c.name && c.pitch && c.hard && c.milestones?.length === 4, `capstone ${c.id || '?'} needs id, name, pitch, hard, 4 milestones`);
+// ---------- lessons: every study section needs one, in the seven-part format ----------
+for (const p of phases) {
+  try {
+    const L = parseLessons(p.num);
+    need(L.length === p.sub.length, `phase ${p.num}: ${p.sub.length} sections but ${L.length} lessons`);
+    p.sub.forEach((x, j) => {
+      const l = L[j]; if (!l) return;
+      need(l.t === x.t, `phase ${p.num}: lesson ${j + 1} is "${l.t}", section is "${x.t}"`);
+      const out = outputs[`${p.num}-${j}`];
+      need(out && out.o && out.h === hashCode(l.code), `phase ${p.num}: the example in "${x.t}" is new or has changed, run node audit/check-lessons.mjs --write ${p.num}`);
+      x.lesson = { ...l, printed: out && out.o, t: undefined };
+    });
+  } catch (e) { errors.push(e.message); }
+}
 if (errors.length) { console.error('Data has problems:\n  - ' + errors.join('\n  - ')); process.exit(1); }
 if (warns.length) console.warn('Depth warnings:\n  - ' + warns.join('\n  - '));
 
@@ -71,4 +86,4 @@ const html = `<!doctype html>
 <script>${js}</script></body></html>`;
 writeFileSync(join(ROOT, 'index.html'), html);
 const n = k => phases.reduce((a, p) => a + p[k].length, 0);
-console.log(`index.html: ${phases.length} topics, ${docs.length} docs, ${n('ex')} exercises, ${n('check')} checkpoints, ${n('further')} further, ${projects.length} capstones, ${(html.length / 1024).toFixed(0)} KB`);
+console.log(`index.html: ${phases.length} topics, ${phases.reduce((a, p) => a + p.sub.length, 0)} study sections, ${docs.length} docs, ${n('ex')} exercises, ${n('check')} checkpoints, ${n('further')} further, ${projects.length} capstones, ${(html.length / 1024).toFixed(0)} KB`);

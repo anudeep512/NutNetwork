@@ -29,7 +29,7 @@ export const phases = [
     ],
     code: [
       [L + 'net/ipv4/ip_forward.c', 'ip_forward(), ip_forward_finish() — TTL check before decrement, ICMP Time Exceeded, DF + MTU → Frag Needed.'],
-      [L + 'net/ipv4/fib_trie.c', 'fib_table_lookup(), check_leaf() — LC-trie walk, backtracking to shorter prefixes.'],
+      [L + 'net/ipv4/fib_trie.c', 'fib_table_lookup() — LC-trie walk, backtracking to shorter prefixes.'],
       [L + 'net/sched/sch_prio.c', 'prio_classify(), prio_dequeue() — strict priority bands, starvation by construction.'],
       [L + 'net/sched/sch_drr.c', 'drr_dequeue() — deficit counter and quantum: byte-fair round robin.'],
       [L + 'net/sched/sch_codel.c', 'codel_qdisc_enqueue(), codel_qdisc_dequeue() — sojourn time measured at dequeue, not enqueue.'],
@@ -377,7 +377,7 @@ export const phases = [
       ['DOCS', 'iptrie', 'https://docs.rs/crate/iptrie/latest', 'Patricia and LC-trie with benchmarks.'],
       ['DOCS', 'ipnet-trie', 'https://docs.rs/crate/ipnet-trie/0.3.1', 'Another LPM baseline.'],
       ['SOURCE', 'proxychains-masq tunnel.rs', 'https://docs.rs/crate/proxychains-masq/latest/source/src/tunnel.rs', 'A real TUN packet loop to read.'],
-      ['BOOK', 'VPN from scratch in Rust (sample)', 'https://leanpub.com/vpnfromscratchinrust/sample.pdf', 'TUN setup and routing walkthrough.'],
+      ['BOOK', 'VPN from scratch in Rust (sample)', 'https://leanpub.com/vpnfromscratchinrust/sample.pdf', 'Free sample of a paid book: TUN setup and routing. Its chapter list is not checked here'],
       ['BLOG', 'Basic routing concepts, part 4: NATs aren’t evil', 'https://blog.apnic.net/2021/09/24/basic-routing-concepts-part-4-nats-arent-evil/', 'Operator view of NAT.'],
       ['TALK', 'Route lookup performance on Linux (slides)', 'https://media.bernat.ch/files/slides-swinog31.pdf', 'LPM structures and their costs.'],
       ['BLOG', 'How NAT traversal works: NAT notes for nerds', 'https://blog.apnic.net/2022/04/26/how-nat-traversal-works-nat-notes-for-nerds/', 'Edge cases your NAT will hit.'],

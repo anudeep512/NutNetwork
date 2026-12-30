@@ -131,6 +131,49 @@ details.x.done .tt{text-decoration:line-through;text-decoration-thickness:2px;op
 .navpn a{border:3px solid var(--ink);padding:8px 12px;text-decoration:none;font:700 13px var(--sans);background:var(--card);box-shadow:4px 4px 0 var(--ink);max-width:48%}
 .navpn small{display:block;font:700 10px var(--mono);color:var(--mute);text-transform:uppercase}
 
+/* the seven parts of a study section */
+.subt .body{min-width:0;gap:20px;padding:16px 16px 18px}
+.part{min-width:0}
+.part>:not(pre,.runbar){max-width:86ch}
+.part h4{display:flex;align-items:center;gap:8px;margin:0 0 6px;font:900 12px var(--mono);text-transform:uppercase;letter-spacing:.06em}
+.part h4 i{font-style:normal;background:var(--c);color:#fff;min-width:22px;height:22px;display:grid;place-items:center}
+.part p{margin:0 0 9px;font-size:15.5px;line-height:1.6}
+.part p.lbl{font:800 10.5px var(--mono);margin:0 0 4px}
+.part p:last-child{margin-bottom:0}
+.part code,.more code{font:.84em var(--mono);background:var(--paper);padding:0 3px;overflow-wrap:anywhere}
+.part .q{font-size:19px;font-weight:800;line-height:1.35}
+.part pre{margin:0 0 12px;border:2px solid var(--ink);padding:11px 13px;overflow:auto;font:12px/1.5 var(--mono);font-stretch:75%;font-variant-ligatures:none}
+.part pre code{background:none;padding:0;font:inherit;overflow-wrap:normal}
+.dia{background:var(--paper)}
+.part .src{background:#1b1b1b;color:#F4EFE4;max-height:460px;margin-bottom:10px}
+.part .out{background:#E9F3EA;border-style:dashed}
+.runbar{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-bottom:4px}
+.copy{border:2px solid var(--ink);background:var(--card);padding:2px 9px;font:800 11px var(--mono);text-transform:uppercase}
+.copy:hover{background:var(--c);color:#fff}
+.part .tiny{font-size:12.5px;color:var(--mute)}
+.todo{display:grid;grid-template-columns:22px 1fr;gap:8px;align-items:start;font-size:14.5px}
+.todo .tick{margin-top:3px}
+.io{margin:0 0 10px;border-left:4px solid var(--c);padding-left:12px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14.5px}
+.io dt{font:800 10.5px/2 var(--mono);text-transform:uppercase;color:var(--mute)}
+.io dd{margin:0;min-width:0}
+.hint{font-size:14.5px;margin-bottom:4px}
+.hint summary,.more>summary{cursor:pointer;font:700 12px var(--mono)}
+.hint p{margin:4px 0 6px 16px;font-size:14.5px}
+.part .ask{border:2px solid var(--ink);background:var(--paper);padding:8px 11px;font-weight:600}
+.part .note{color:var(--mute);font-size:13px}
+.qa{margin:0 0 10px;padding-left:22px;display:grid;gap:6px;font-size:15px}
+.qa li::marker{font:800 12px var(--mono);color:var(--c)}
+.qa summary{cursor:pointer;font-weight:600}
+.qa details p{margin:4px 0 4px 16px;color:var(--mute)}
+.qa details[open] p{color:var(--ink)}
+.dot{color:var(--c);text-align:center}
+.warn{display:inline-block;font:700 10.5px var(--mono);border:1.5px dashed #B91C1C;color:#B91C1C;padding:0 5px}
+.more{border-top:2px dashed var(--rule);padding-top:10px}
+.more>div{display:grid;gap:6px;padding-top:10px}
+.more .lbl{margin-top:8px}
+.lead2{margin:0 0 6px;font-size:14px;color:var(--mute)}
+.grid2>div{min-width:0}
+
 /* sheets */
 .sheet h1{margin:0 0 6px;font-weight:900;font-stretch:125%;font-size:clamp(28px,5vw,48px);text-transform:uppercase}
 .sheet .lead{font:500 12px var(--mono);color:var(--mute);margin:0 0 20px}
@@ -179,6 +222,10 @@ table.src th{font:800 11px var(--mono);text-transform:uppercase;background:var(-
   details.x summary{grid-template-columns:22px 1fr}
   details.x .no{display:none}
   details.x .xb{padding:8px 12px 12px 12px}
+  .subt .body{padding:14px 12px}
+  .part pre{font-size:11px;padding:9px 10px}
+  .part .q{font-size:17px}
+  .io{grid-template-columns:1fr;gap:0}
   .fgroup ul{columns:1}
   .caps{grid-template-columns:1fr}
   .encap{padding-left:8px;flex-wrap:wrap}
